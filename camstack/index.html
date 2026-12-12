@@ -1,0 +1,1170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="theme-color" content="#F7F5F2">
+    <title>CamStack for Mac | Free PTZOptics camera control by HarpElle</title>
+    <meta name="description" content="CamStack 1.2 is a free, Apple-notarized macOS 14+ app for church livestream volunteers controlling 1 to 8 PTZOptics cameras over VISCA over IP beside Wirecast or OBS.">
+    <meta name="robots" content="index,follow,max-image-preview:large">
+    <link rel="canonical" href="https://harpelle.com/camstack/">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="HarpElle">
+    <meta property="og:url" content="https://harpelle.com/camstack/">
+    <meta property="og:title" content="CamStack for Mac | Free PTZOptics camera control by HarpElle">
+    <meta property="og:description" content="Free, Apple-notarized macOS 14+ camera control panel for church livestream volunteers. Controls 1 to 8 PTZOptics cameras over VISCA over IP beside Wirecast or OBS.">
+    <meta property="og:image" content="https://harpelle.com/assets/camstack/camstack-og.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="CamStack for Mac by HarpElle: a narrow 360pt PTZOptics control panel showing per-camera preset buttons.">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="CamStack for Mac | Free PTZOptics camera control by HarpElle">
+    <meta name="twitter:description" content="Free, Apple-notarized macOS 14+ camera control panel for church livestream volunteers controlling 1 to 8 PTZOptics cameras over VISCA over IP.">
+    <meta name="twitter:image" content="https://harpelle.com/assets/camstack/camstack-og.png">
+    <meta name="twitter:image:alt" content="CamStack for Mac by HarpElle: a narrow 360pt PTZOptics control panel showing per-camera preset buttons.">
+    <link rel="icon" href="/assets/brand/favicon.ico" sizes="any">
+    <link rel="icon" href="/assets/brand/favicon-32x32.png" type="image/png" sizes="32x32">
+    <link rel="icon" href="/assets/brand/favicon-16x16.png" type="image/png" sizes="16x16">
+    <link rel="apple-touch-icon" href="/assets/brand/apple-touch-icon.png">
+    <link rel="manifest" href="/manifest.webmanifest">
+    <link rel="preload" href="/assets/fonts/zilla-slab-latin-600.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/assets/fonts/plus-jakarta-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "BreadcrumbList",
+          "@id": "https://harpelle.com/camstack/#breadcrumb",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "HarpElle",
+              "item": "https://harpelle.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "CamStack",
+              "item": "https://harpelle.com/camstack/"
+            }
+          ]
+        },
+        {
+          "@type": "SoftwareApplication",
+          "@id": "https://harpelle.com/camstack/#app",
+          "name": "CamStack",
+          "url": "https://harpelle.com/camstack/",
+          "image": "https://harpelle.com/assets/camstack/camstack-og.png",
+          "softwareVersion": "1.2 (1)",
+          "applicationCategory": "MultimediaApplication",
+          "operatingSystem": "macOS 14+",
+          "processorRequirements": "Apple Silicon or Intel (Universal)",
+          "description": "Free, Apple-notarized universal macOS 14+ app built for church livestream volunteers controlling 1 to 8 PTZOptics cameras over VISCA over IP (UDP 1259) in a narrow 360pt panel beside Wirecast or OBS.",
+          "featureList": [
+            "Controls 1 to 8 PTZOptics cameras over VISCA over IP (UDP 1259)",
+            "Narrow 360pt floating panel designed to sit beside Wirecast or OBS",
+            "Per-camera preset buttons without a separate camera selector step",
+            "Hold-to-move pan, tilt, and zoom that stops immediately on release",
+            "Preset overwrites locked inside Settings behind confirmation",
+            "Automatic blocking of reserved PTZOptics presets 90 to 99 including preset 95 OSD menu",
+            "Auto-tracking toggle for Move 4K, Move SE, and Link 4K models",
+            "Portable JSON setup export and import"
+          ],
+          "offers": {
+            "@type": "Offer",
+            "price": "0",
+            "priceCurrency": "USD"
+          },
+          "publisher": {
+            "@type": "Organization",
+            "@id": "https://harpelle.com/#organization",
+            "name": "HarpElle LLC",
+            "url": "https://harpelle.com/"
+          }
+        }
+      ]
+    }
+    </script>
+    <style>
+        /* ---- Fonts (self-hosted, SIL OFL 1.1) ---- */
+        @font-face {
+            font-family: 'Plus Jakarta Sans';
+            font-style: normal;
+            font-weight: 400 700;
+            font-display: swap;
+            src: url('/assets/fonts/plus-jakarta-sans-latin.woff2') format('woff2');
+        }
+        @font-face {
+            font-family: 'Plus Jakarta Sans';
+            font-style: italic;
+            font-weight: 400 700;
+            font-display: swap;
+            src: url('/assets/fonts/plus-jakarta-sans-latin-italic.woff2') format('woff2');
+        }
+        @font-face {
+            font-family: 'Plus Jakarta Sans Fallback';
+            src: local('Arial');
+            ascent-override: 103.80%;
+            descent-override: 22.20%;
+            line-gap-override: 0%;
+        }
+        @font-face {
+            font-family: 'Zilla Slab';
+            font-style: normal;
+            font-weight: 300;
+            font-display: swap;
+            src: url('/assets/fonts/zilla-slab-latin-300.woff2') format('woff2');
+        }
+        @font-face {
+            font-family: 'Zilla Slab';
+            font-style: italic;
+            font-weight: 300;
+            font-display: swap;
+            src: url('/assets/fonts/zilla-slab-latin-300-italic.woff2') format('woff2');
+        }
+        @font-face {
+            font-family: 'Zilla Slab';
+            font-style: normal;
+            font-weight: 500;
+            font-display: swap;
+            src: url('/assets/fonts/zilla-slab-latin-500.woff2') format('woff2');
+        }
+        @font-face {
+            font-family: 'Zilla Slab';
+            font-style: normal;
+            font-weight: 600;
+            font-display: swap;
+            src: url('/assets/fonts/zilla-slab-latin-600.woff2') format('woff2');
+        }
+        @font-face {
+            font-family: 'Zilla Slab Fallback';
+            src: local('Georgia');
+            ascent-override: 93%;
+            descent-override: 27%;
+            line-gap-override: 0%;
+        }
+
+        /* ---- Tokens (HarpElle "Balanced Craft") ---- */
+        :root {
+            --color-dark-anchor: #35312E;
+            --color-light-foundation: #F7F5F2;
+            --color-mid-neutral: #8E8680;
+            --color-mid-neutral-ink: #6F6862;
+            --color-pink-accent: #B89A8F;
+            --color-pink-accent-ink: #A47E70;
+            --color-purple-accent: #9280A0;
+            --color-border-hairline: #E3DFD9;
+            --color-surface-sunken: #EDEAE5;
+            --color-text-on-dark-soft: #E8E4DF;
+            --color-dark-hover: #2A2724;
+            --color-dark-card: #3B3733;
+            --color-light-hover: #ECE9E4;
+            --veil-dark: rgba(53, 49, 46, .06);
+            --font-display: 'Zilla Slab', 'Zilla Slab Fallback', Georgia, serif;
+            --font-sans: 'Plus Jakarta Sans', 'Plus Jakarta Sans Fallback', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            --shadow-card: 0 1px 3px rgba(53, 49, 46, .08);
+            --shadow-raised: 0 4px 12px rgba(53, 49, 46, .12);
+            --shadow-overlay: 0 12px 32px rgba(53, 49, 46, .18);
+            --max-width: 1120px;
+        }
+
+        @media (prefers-reduced-motion: no-preference) {
+            @view-transition { navigation: auto; }
+        }
+
+        * { box-sizing: border-box; }
+        html { scroll-behavior: smooth; }
+        @media (prefers-reduced-motion: reduce) {
+            html { scroll-behavior: auto; }
+        }
+        body {
+            margin: 0;
+            background: var(--color-light-foundation);
+            color: var(--color-dark-anchor);
+            font-family: var(--font-sans);
+            -webkit-font-smoothing: antialiased;
+        }
+        a {
+            color: var(--color-dark-anchor);
+            text-decoration: none;
+            transition: color 160ms ease, background 160ms ease, transform 160ms ease, box-shadow 160ms ease;
+        }
+        a:hover { color: var(--color-dark-hover); }
+        a:focus-visible,
+        button:focus-visible {
+            outline: 2px solid var(--color-dark-anchor);
+            outline-offset: 3px;
+            border-radius: 4px;
+        }
+        .dark-band a:focus-visible,
+        .dark-band button:focus-visible {
+            outline-color: var(--color-light-foundation);
+        }
+        img { display: block; max-width: 100%; }
+        .container { max-width: var(--max-width); margin: 0 auto; }
+
+        .skip-link {
+            position: absolute;
+            left: -9999px;
+            top: 0;
+            display: inline-flex;
+            align-items: center;
+            min-height: 44px;
+            background: var(--color-dark-anchor);
+            color: var(--color-light-foundation);
+            padding: 10px 18px;
+            border-radius: 0 0 8px 0;
+            font-size: 14px;
+            font-weight: 600;
+            z-index: 100;
+        }
+        .skip-link:focus { left: 0; color: var(--color-light-foundation); }
+
+        .overline {
+            font-size: 11px;
+            font-weight: 700;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+            color: var(--color-mid-neutral-ink);
+        }
+        .overline--pink { color: var(--color-pink-accent); }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            white-space: nowrap;
+            flex-shrink: 0;
+            min-height: 46px;
+            padding: 0 24px;
+            border-radius: 8px;
+            font-size: 14px;
+            font-weight: 600;
+        }
+        .btn--primary {
+            background: var(--color-dark-anchor);
+            color: var(--color-light-foundation);
+        }
+        .btn--primary:hover { background: var(--color-dark-hover); color: var(--color-light-foundation); }
+        .btn--outline { border: 1px solid var(--color-dark-anchor); }
+        .btn--outline:hover { background: var(--veil-dark); color: var(--color-dark-anchor); }
+
+        .inline-link {
+            text-decoration: underline;
+            text-underline-offset: 0.2em;
+            font-weight: 600;
+        }
+
+        /* ---- Header ---- */
+        #site-header {
+            position: sticky;
+            top: 0;
+            z-index: 50;
+            background: rgba(247, 245, 242, .96);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+            border-bottom: 1px solid transparent;
+            transition: box-shadow 160ms ease, border-color 160ms ease;
+        }
+        #site-header.is-scrolled {
+            border-bottom-color: var(--color-border-hairline);
+            box-shadow: var(--shadow-card);
+        }
+        .header-inner {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 16px;
+            padding: 16px max(32px, env(safe-area-inset-right)) 16px max(32px, env(safe-area-inset-left));
+        }
+        .header-brand {
+            display: inline-flex;
+            align-items: center;
+            min-height: 44px;
+            flex-shrink: 0;
+        }
+        .header-logo { height: 42px; width: auto; }
+        .site-nav {
+            display: flex;
+            gap: 28px;
+            align-items: center;
+            font-size: 14px;
+            font-weight: 600;
+        }
+        .site-nav a {
+            color: var(--color-mid-neutral-ink);
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            min-width: 44px;
+            min-height: 44px;
+        }
+        .site-nav a:hover { color: var(--color-dark-anchor); }
+        .nav-pill {
+            display: inline-flex;
+            align-items: center;
+            white-space: nowrap;
+            flex-shrink: 0;
+            height: 44px;
+            padding: 0 16px;
+            border: 1px solid var(--color-dark-anchor);
+            border-radius: 8px;
+            font-size: 13px;
+            font-weight: 600;
+        }
+        .site-nav a.nav-pill { color: var(--color-dark-anchor); }
+        .site-nav a.nav-pill:hover { background: var(--veil-dark); }
+
+        /* ---- Hero ---- */
+        .hero {
+            padding: 64px 32px 84px;
+            display: grid;
+            grid-template-columns: minmax(0, 1.15fr) minmax(300px, 400px);
+            gap: 64px;
+            align-items: center;
+        }
+        .hero-copy {
+            display: flex;
+            flex-direction: column;
+            gap: 22px;
+            align-items: flex-start;
+        }
+        .app-lockup {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+        }
+        .app-icon {
+            width: 60px;
+            height: 60px;
+            border-radius: 14px;
+            box-shadow: var(--shadow-raised);
+            flex-shrink: 0;
+        }
+        .app-meta {
+            display: flex;
+            flex-direction: column;
+            gap: 4px;
+        }
+        .app-attribution {
+            font-size: 14px;
+            color: var(--color-mid-neutral-ink);
+            font-weight: 500;
+        }
+        .hero h1 {
+            font-family: var(--font-display);
+            font-size: clamp(2.4rem, 4.4vw, 3.5rem);
+            line-height: 1.08;
+            font-weight: 600;
+            letter-spacing: -0.02em;
+            margin: 0;
+            text-wrap: balance;
+        }
+        .hero-lead {
+            font-size: 18px;
+            line-height: 1.65;
+            margin: 0;
+            max-width: 50ch;
+            text-wrap: pretty;
+        }
+        .hero-actions {
+            display: flex;
+            gap: 14px;
+            flex-wrap: wrap;
+            padding-top: 4px;
+        }
+        .facts-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px 18px;
+            margin: 4px 0 0;
+            padding: 16px 0 0;
+            border-top: 1px solid var(--color-border-hairline);
+            list-style: none;
+            font-size: 13px;
+            font-weight: 500;
+            color: var(--color-mid-neutral-ink);
+            width: 100%;
+        }
+        .facts-list li {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .facts-list li::before {
+            content: "";
+            width: 6px;
+            height: 6px;
+            border-radius: 999px;
+            background: var(--color-pink-accent);
+            flex-shrink: 0;
+        }
+
+        .hero > *, .download-card > *, .palette-stage, .feature-card, .connect-card { min-width: 0; }
+        .palette-stage {
+            background: var(--color-surface-sunken);
+            border: 1px solid var(--color-border-hairline);
+            border-radius: 16px;
+            padding: 24px 20px 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 16px;
+        }
+        .palette-frame {
+            width: 100%;
+            max-width: 312px;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: var(--shadow-overlay);
+        }
+        .palette-frame img {
+            width: 100%;
+            height: auto;
+        }
+        .palette-caption {
+            margin: 0;
+            font-size: 13px;
+            line-height: 1.5;
+            color: var(--color-mid-neutral-ink);
+            text-align: center;
+            max-width: 34ch;
+        }
+
+        /* ---- Dark band: Volunteer safety & features ---- */
+        .dark-band {
+            background: var(--color-dark-anchor);
+            color: var(--color-light-foundation);
+        }
+        .dark-inner {
+            padding: 80px 32px 88px;
+            display: flex;
+            flex-direction: column;
+            gap: 40px;
+        }
+        .band-head {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+            max-width: 60ch;
+        }
+        .band-head h2 {
+            font-family: var(--font-display);
+            font-size: 40px;
+            line-height: 1.18;
+            font-weight: 500;
+            margin: 0;
+            text-wrap: balance;
+        }
+        .band-intro {
+            margin: 0;
+            font-size: 18px;
+            line-height: 1.65;
+            color: var(--color-text-on-dark-soft);
+            text-wrap: pretty;
+        }
+        .feature-grid {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 20px;
+        }
+        .feature-card {
+            background: var(--color-dark-card);
+            border-radius: 12px;
+            padding: 24px;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+        .feature-card h3 {
+            margin: 0;
+            font-size: 18px;
+            font-weight: 600;
+            line-height: 1.35;
+            color: var(--color-light-foundation);
+        }
+        .feature-card p {
+            margin: 0;
+            font-size: 14px;
+            line-height: 1.65;
+            color: var(--color-text-on-dark-soft);
+            text-wrap: pretty;
+        }
+
+        /* ---- Compatibility & specs ---- */
+        .section-block {
+            padding: 80px 32px;
+            display: flex;
+            flex-direction: column;
+            gap: 32px;
+        }
+        .section-block--tight-bottom { padding-bottom: 48px; }
+        .section-head {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+            max-width: 62ch;
+        }
+        .section-head h2 {
+            font-family: var(--font-display);
+            font-size: 36px;
+            line-height: 1.2;
+            font-weight: 500;
+            margin: 0;
+            text-wrap: balance;
+        }
+        .section-head p {
+            margin: 4px 0 0;
+            font-size: 16px;
+            line-height: 1.7;
+            color: var(--color-mid-neutral-ink);
+            text-wrap: pretty;
+        }
+        .spec-grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 24px;
+        }
+        .spec-item {
+            border-top: 1px solid var(--color-border-hairline);
+            padding-top: 20px;
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+        }
+        .spec-item h3 {
+            margin: 0;
+            font-size: 18px;
+            font-weight: 600;
+            line-height: 1.4;
+        }
+        .spec-item p {
+            margin: 0;
+            font-size: 15px;
+            line-height: 1.65;
+            color: var(--color-mid-neutral-ink);
+            text-wrap: pretty;
+        }
+
+        /* ---- Download band ---- */
+        .sunken-band {
+            background: var(--color-surface-sunken);
+        }
+        .download-wrap {
+            padding: 80px 32px;
+        }
+        .download-card {
+            background: var(--color-light-foundation);
+            border: 1px solid var(--color-border-hairline);
+            border-radius: 16px;
+            padding: 40px;
+            box-shadow: var(--shadow-raised);
+            display: grid;
+            grid-template-columns: minmax(0, 1.2fr) minmax(260px, 0.8fr);
+            gap: 40px;
+            align-items: center;
+        }
+        .download-copy {
+            display: flex;
+            flex-direction: column;
+            gap: 14px;
+        }
+        .download-copy h2 {
+            font-family: var(--font-display);
+            font-size: 36px;
+            line-height: 1.18;
+            font-weight: 500;
+            margin: 0;
+        }
+        .download-copy p {
+            margin: 0;
+            font-size: 16px;
+            line-height: 1.65;
+            color: var(--color-mid-neutral-ink);
+            max-width: 50ch;
+        }
+        .download-buttons {
+            display: flex;
+            gap: 12px;
+            flex-wrap: wrap;
+            padding-top: 8px;
+        }
+        .download-meta {
+            border-left: 1px solid var(--color-border-hairline);
+            padding-left: 32px;
+            display: flex;
+            flex-direction: column;
+            gap: 14px;
+        }
+        .meta-row {
+            display: flex;
+            flex-direction: column;
+            gap: 2px;
+        }
+        .meta-row dt {
+            font-size: 11px;
+            font-weight: 700;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+            color: var(--color-mid-neutral-ink);
+        }
+        .meta-row dd {
+            margin: 0;
+            font-size: 15px;
+            font-weight: 600;
+            color: var(--color-dark-anchor);
+        }
+
+        /* ---- Setup guide ---- */
+        .steps-list {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            flex-direction: column;
+        }
+        .step-row {
+            display: grid;
+            grid-template-columns: 44px minmax(0, 1fr);
+            gap: 20px;
+            padding: 24px 0;
+            border-top: 1px solid var(--color-border-hairline);
+            align-items: start;
+        }
+        .step-row:last-child { border-bottom: 1px solid var(--color-border-hairline); }
+        .step-num {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 36px;
+            height: 36px;
+            border-radius: 999px;
+            background: var(--color-surface-sunken);
+            border: 1px solid var(--color-border-hairline);
+            font-size: 13px;
+            font-weight: 700;
+            color: var(--color-dark-anchor);
+        }
+        .step-body {
+            display: flex;
+            flex-direction: column;
+            gap: 6px;
+        }
+        .step-body h3 {
+            margin: 0;
+            font-size: 18px;
+            font-weight: 600;
+            line-height: 1.4;
+        }
+        .step-body p {
+            margin: 0;
+            font-size: 16px;
+            line-height: 1.65;
+            color: var(--color-mid-neutral-ink);
+            max-width: 68ch;
+        }
+
+        /* ---- Questions ---- */
+        .qa-grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 28px 40px;
+        }
+        .qa-item {
+            border-top: 1px solid var(--color-border-hairline);
+            padding-top: 20px;
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+        }
+        .qa-item h3 {
+            margin: 0;
+            font-size: 17px;
+            font-weight: 600;
+            line-height: 1.4;
+        }
+        .qa-item p {
+            margin: 0;
+            font-size: 15px;
+            line-height: 1.65;
+            color: var(--color-mid-neutral-ink);
+            text-wrap: pretty;
+        }
+
+        /* ---- Studio connection & support ---- */
+        .studio-connect {
+            padding: 72px 32px;
+            display: flex;
+            flex-direction: column;
+            gap: 32px;
+        }
+        .connect-head {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-end;
+            gap: 24px;
+            flex-wrap: wrap;
+        }
+        .connect-head h2 {
+            font-family: var(--font-display);
+            font-size: 32px;
+            line-height: 1.2;
+            font-weight: 500;
+            margin: 8px 0 0;
+            max-width: 28ch;
+        }
+        .connect-grid {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 20px;
+        }
+        .connect-card {
+            background: var(--color-light-foundation);
+            border: 1px solid var(--color-border-hairline);
+            border-radius: 12px;
+            padding: 24px;
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+            box-shadow: var(--shadow-card);
+        }
+        .connect-card:hover {
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-raised);
+        }
+        .connect-card h3 {
+            margin: 0;
+            font-size: 18px;
+            font-weight: 600;
+        }
+        .connect-card p {
+            margin: 0;
+            font-size: 14px;
+            line-height: 1.6;
+            color: var(--color-mid-neutral-ink);
+        }
+        .connect-card .card-go {
+            margin-top: auto;
+            padding-top: 10px;
+            font-size: 14px;
+            font-weight: 600;
+            color: var(--color-dark-anchor);
+        }
+        .support-bar {
+            border-top: 1px solid var(--color-border-hairline);
+            padding-top: 24px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 16px 32px;
+            flex-wrap: wrap;
+            font-size: 15px;
+            line-height: 1.6;
+        }
+        .support-bar p { margin: 0; }
+        .affiliation-note {
+            font-size: 13px;
+            color: var(--color-mid-neutral-ink);
+        }
+
+        /* ---- Footer ---- */
+        .site-footer { border-top: 1px solid var(--color-border-hairline); }
+        .footer-inner {
+            padding: 48px 32px 36px;
+            display: flex;
+            flex-direction: column;
+            gap: 28px;
+        }
+        .footer-top {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 24px;
+            flex-wrap: wrap;
+        }
+        .footer-brand {
+            display: inline-flex;
+            align-items: center;
+            min-height: 44px;
+            gap: 16px;
+            flex-wrap: wrap;
+        }
+        .footer-brand img { height: 36px; width: auto; }
+        .footer-links {
+            display: flex;
+            gap: 24px;
+            flex-wrap: wrap;
+            font-size: 14px;
+            font-weight: 600;
+        }
+        .footer-links a {
+            display: inline-flex;
+            align-items: center;
+            min-height: 44px;
+        }
+        .footer-bottom {
+            border-top: 1px solid var(--color-border-hairline);
+            padding-top: 20px;
+            display: flex;
+            justify-content: space-between;
+            gap: 12px 24px;
+            flex-wrap: wrap;
+            font-size: 13px;
+            color: var(--color-mid-neutral-ink);
+        }
+
+        /* ---- Responsive ---- */
+        @media (max-width: 960px) {
+            .hero {
+                grid-template-columns: 1fr;
+                gap: 40px;
+                padding: 48px 24px 64px;
+            }
+            .palette-stage {
+                max-width: 420px;
+                width: 100%;
+                justify-self: center;
+            }
+            .feature-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+            .download-card {
+                grid-template-columns: 1fr;
+                gap: 28px;
+                padding: 28px;
+            }
+            .download-meta {
+                border-left: 0;
+                border-top: 1px solid var(--color-border-hairline);
+                padding-left: 0;
+                padding-top: 24px;
+                display: grid;
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+                gap: 16px;
+            }
+            .connect-grid { grid-template-columns: 1fr; }
+        }
+        @media (max-width: 720px) {
+            .header-inner { padding: 12px max(24px, env(safe-area-inset-right)) 12px max(24px, env(safe-area-inset-left)); }
+            .site-nav { gap: 18px; }
+            .dark-inner, .section-block, .download-wrap, .studio-connect { padding: 56px 24px; }
+            .band-head h2 { font-size: 32px; }
+            .section-head h2, .download-copy h2 { font-size: 30px; }
+            .feature-grid, .spec-grid, .qa-grid { grid-template-columns: 1fr; }
+            .footer-inner { padding: 40px 24px 32px; }
+        }
+        @media (max-width: 620px) {
+            .site-nav a.nav-secondary { display: none; }
+        }
+        @media (max-width: 480px) {
+            .header-inner { padding: 12px max(16px, env(safe-area-inset-right)) 12px max(16px, env(safe-area-inset-left)); }
+            .header-logo { height: 36px; }
+            .hero, .dark-inner, .section-block, .download-wrap, .studio-connect, .footer-inner {
+                padding-left: 16px;
+                padding-right: 16px;
+            }
+            .download-card { padding: 24px 20px; }
+            .download-meta { grid-template-columns: 1fr; }
+            .step-row { grid-template-columns: 36px minmax(0, 1fr); gap: 14px; }
+            .btn { width: 100%; padding: 0 16px; white-space: normal; text-align: center; }
+        }
+    </style>
+</head>
+<body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header id="site-header">
+        <div class="container header-inner">
+            <a class="header-brand" href="/" aria-label="HarpElle home">
+                <img class="header-logo" src="/assets/brand/HarpElle_Primary_Light.svg" alt="HarpElle" height="42">
+            </a>
+            <nav class="site-nav" aria-label="Primary">
+                <a class="nav-secondary" href="/">Studio</a>
+                <a class="nav-secondary" href="#safety">Features</a>
+                <a class="nav-secondary" href="#setup">Setup</a>
+                <a class="nav-pill" href="#download">Download 1.2</a>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main">
+        <section class="container hero" aria-label="CamStack overview">
+            <div class="hero-copy">
+                <div class="app-lockup">
+                    <img class="app-icon" src="/assets/camstack/camstack-icon-256.png" alt="CamStack app icon" width="60" height="60">
+                    <div class="app-meta">
+                        <div class="overline">Free macOS app · Version 1.2 (1)</div>
+                        <div class="app-attribution">CamStack, a HarpElle app</div>
+                    </div>
+                </div>
+                <h1>PTZOptics camera control built for church volunteers.</h1>
+                <p class="hero-lead">CamStack sits in a narrow 360pt panel beside Wirecast or OBS so every camera has its own preset buttons. Free, Apple-notarized, and built for macOS 14+ across 1 to 8 cameras over VISCA over IP.</p>
+                <div class="hero-actions">
+                    <a class="btn btn--primary" href="#download">Download CamStack 1.2</a>
+                    <a class="btn btn--outline" href="#setup">Read the setup guide</a>
+                </div>
+                <ul class="facts-list" aria-label="Key specifications">
+                    <li>Free for churches and live teams</li>
+                    <li>Universal macOS 14+ (Apple Silicon and Intel)</li>
+                    <li>Apple notarized</li>
+                    <li>VISCA over IP (UDP 1259)</li>
+                </ul>
+            </div>
+
+            <figure class="palette-stage">
+                <div class="palette-frame">
+                    <img src="/assets/camstack/camstack-palette.png" alt="CamStack 360pt dark macOS control palette showing three connected PTZOptics cameras, each with pan buttons, 5-position preset rail, Full Stage tile, PIP buttons, tilt and zoom controls, and an auto-tracking toggle" width="360" height="726" fetchpriority="high">
+                </div>
+                <figcaption class="palette-caption">The 360pt control palette beside your switcher. Every camera shows its own preset buttons without switching active camera first.</figcaption>
+            </figure>
+        </section>
+
+        <section id="safety" class="dark-band">
+            <div class="container dark-inner">
+                <div class="band-head">
+                    <div class="overline overline--pink">Designed for live Sundays</div>
+                    <h2>Built so one stray click never ruins the shot.</h2>
+                    <p class="band-intro">Most PTZ apps are built for broadcast engineers who run cameras every day. CamStack is built for rotating church volunteers who sit down ten minutes before the service starts.</p>
+                </div>
+                <div class="feature-grid">
+                    <article class="feature-card">
+                        <div class="overline overline--pink">Direct controls</div>
+                        <h3>No camera selector step</h3>
+                        <p>Control 1 to 8 cameras stacked in one 360pt column. Each camera card displays its own 5-button pan rail, optional wide shots, and PIP presets, so volunteers never send a command to the wrong camera.</p>
+                    </article>
+                    <article class="feature-card">
+                        <div class="overline overline--pink">Hold-to-move</div>
+                        <h3>Stops the moment you let go</h3>
+                        <p>Pan, tilt, and zoom run only while pressed. Letting go of the button, dragging off, or switching apps sends stop right away, paired with global speed limits so manual adjustments stay smooth on air.</p>
+                    </article>
+                    <article class="feature-card">
+                        <div class="overline overline--pink">Protected shots</div>
+                        <h3>Preset overwrites stay locked</h3>
+                        <p>There are no accidental long-press or right-click saves on the live palette. Overwriting a preset is locked inside Settings behind an explicit confirmation dialog so Sunday presets stay intact.</p>
+                    </article>
+                    <article class="feature-card">
+                        <div class="overline overline--pink">Reserved guard</div>
+                        <h3>Blocks presets 90 to 99</h3>
+                        <p>PTZOptics reserves presets 90 to 99 for system actions, including preset 95 which pops open the on-screen OSD menu on air. CamStack blocks 90 to 99 automatically across every save and test path.</p>
+                    </article>
+                    <article class="feature-card">
+                        <div class="overline overline--pink">Auto-tracking</div>
+                        <h3>One-click tracking toggle</h3>
+                        <p>Turn on-board auto-tracking on or off directly from Move 4K, Move SE, and Link 4K cards. CamStack sends VISCA over IP first and falls back to HTTP-CGI automatically if your camera firmware prefers it.</p>
+                    </article>
+                    <article class="feature-card">
+                        <div class="overline overline--pink">Backup &amp; transfer</div>
+                        <h3>Portable JSON configuration</h3>
+                        <p>Export your cameras, labels, preset mappings, and speed limits to a single JSON file in Settings. Keep a backup in cloud storage or restore your whole booth setup onto a spare Mac in seconds.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="compatibility" class="container section-block">
+            <div class="section-head">
+                <div class="overline">Compatibility</div>
+                <h2>Tested live on real church cameras.</h2>
+                <p>CamStack speaks standard PTZOptics VISCA over IP on UDP port 1259 over your local network. No cloud login, no subscription, and no camera relay required.</p>
+            </div>
+            <div class="spec-grid">
+                <div class="spec-item">
+                    <h3>Tested live hardware</h3>
+                    <p>Confirmed working on live Sunday church rigs with PTZOptics Move 4K, Move SE, and Gen 2 NDI|HX cameras over UDP port 1259.</p>
+                </div>
+                <div class="spec-item">
+                    <h3>Supported PTZOptics models</h3>
+                    <p>Includes profiles for Move 4K, Move SE, Link 4K, Gen 2 NDI|HX, Other PTZOptics (Tracking), and Other PTZOptics (Standard). Auto-tracking activates on tracking-capable models.</p>
+                </div>
+                <div class="spec-item">
+                    <h3>Built to sit beside your switcher</h3>
+                    <p>Fixed 360pt width with resizable height and an optional Keep on Top window toggle, leaving the rest of your screen open for Wirecast, OBS, or ProPresenter.</p>
+                </div>
+                <div class="spec-item">
+                    <h3>Mac requirements</h3>
+                    <p>Requires macOS 14 (Sonoma) or newer. Universal app running natively on Apple Silicon and Intel Macs, signed and notarized with Apple under HarpElle LLC.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="download" class="sunken-band" aria-label="Download CamStack">
+            <div class="container download-wrap">
+                <div class="download-card">
+                    <div class="download-copy">
+                        <div class="overline">Download</div>
+                        <h2>Get CamStack 1.2 for Mac.</h2>
+                        <p>Free for churches, schools, and live-production teams. Choose the disk image (.dmg) for drag-to-Applications install, or the zip archive if you prefer to unpack directly.</p>
+                        <!--
+                          DOWNLOAD_URL_PLACEHOLDER:
+                          Built notarized binaries live locally at:
+                          ~/Library/Mobile Documents/com~apple~CloudDocs/Livestream Assets/CamStack 1.2 Distribution/
+                          Upload CamStack-1.2.dmg (6.0 MB) and CamStack-1.2-macOS.zip (5.4 MB) to your chosen public host
+                          (for example Cloudflare R2 or a public GitHub Release) and replace the two href values below.
+                        -->
+                        <div class="download-buttons">
+                            <a class="btn btn--primary" href="https://downloads.harpelle.com/camstack/CamStack-1.2.dmg" data-download-placeholder="true">Download CamStack-1.2.dmg</a>
+                            <a class="btn btn--outline" href="https://downloads.harpelle.com/camstack/CamStack-1.2-macOS.zip" data-download-placeholder="true">Download .zip archive</a>
+                        </div>
+                    </div>
+                    <dl class="download-meta">
+                        <div class="meta-row">
+                            <dt>Version</dt>
+                            <dd>1.2 (1)</dd>
+                        </div>
+                        <div class="meta-row">
+                            <dt>Requirements</dt>
+                            <dd>macOS 14+ (Apple Silicon &amp; Intel)</dd>
+                        </div>
+                        <div class="meta-row">
+                            <dt>Verification</dt>
+                            <dd>Apple Notarized (HarpElle LLC)</dd>
+                        </div>
+                        <div class="meta-row">
+                            <dt>Package sizes</dt>
+                            <dd>DMG 6.0 MB · ZIP 5.4 MB</dd>
+                        </div>
+                    </dl>
+                </div>
+            </div>
+        </section>
+
+        <section id="setup" class="container section-block section-block--tight-bottom">
+            <div class="section-head">
+                <div class="overline">Install and setup</div>
+                <h2>Up and running before rehearsal.</h2>
+                <p>Five quick steps take you from download to a locked-down Sunday booth setup.</p>
+            </div>
+            <ol class="steps-list">
+                <li class="step-row">
+                    <span class="step-num" aria-hidden="true">1</span>
+                    <div class="step-body">
+                        <h3>Install CamStack</h3>
+                        <p>Open <strong>CamStack-1.2.dmg</strong> and drag CamStack into Applications, or unzip <strong>CamStack-1.2-macOS.zip</strong> and move the app there. Launch CamStack once to confirm it opens cleanly.</p>
+                    </div>
+                </li>
+                <li class="step-row">
+                    <span class="step-num" aria-hidden="true">2</span>
+                    <div class="step-body">
+                        <h3>Allow Local Network access</h3>
+                        <p>When macOS asks whether CamStack can find devices on local networks, click Allow. If you missed the prompt, turn on CamStack in <strong>System Settings &gt; Privacy &amp; Security &gt; Local Network</strong>.</p>
+                    </div>
+                </li>
+                <li class="step-row">
+                    <span class="step-num" aria-hidden="true">3</span>
+                    <div class="step-body">
+                        <h3>Add your cameras in Settings</h3>
+                        <p>Click the gear icon or press <strong>Command-,</strong> to open Settings. Enter each camera's static IP address, port <strong>1259</strong> (PTZOptics VISCA over UDP), and camera model. Add, remove, or reorder 1 to 8 cameras to match your room.</p>
+                    </div>
+                </li>
+                <li class="step-row">
+                    <span class="step-num" aria-hidden="true">4</span>
+                    <div class="step-body">
+                        <h3>Label and save your presets</h3>
+                        <p>Switch to the Presets tab to label your 5 pan-rail buttons, optional Wide shots, and PIP buttons. Aim with the hold-to-move arrows, test each preset, and save positions with confirmation. Presets 90 to 99 are blocked automatically.</p>
+                    </div>
+                </li>
+                <li class="step-row">
+                    <span class="step-num" aria-hidden="true">5</span>
+                    <div class="step-body">
+                        <h3>Export a JSON backup</h3>
+                        <p>In <strong>Settings &gt; Cameras</strong>, click <strong>Export setup</strong> to save a JSON file of your cameras, preset labels, preset numbers, and speed limits so you can restore on a backup Mac anytime.</p>
+                    </div>
+                </li>
+            </ol>
+        </section>
+
+        <section id="questions" class="container section-block">
+            <div class="section-head">
+                <div class="overline">Questions</div>
+                <h2>Common booth questions.</h2>
+            </div>
+            <div class="qa-grid">
+                <div class="qa-item">
+                    <h3>Does CamStack replace Wirecast or OBS?</h3>
+                    <p>No. CamStack is a dedicated camera-control companion. Its 360pt window stays beside your switcher so volunteers see their video preview and every camera's presets at the same time.</p>
+                </div>
+                <div class="qa-item">
+                    <h3>Why does CamStack block presets 90 to 99?</h3>
+                    <p>PTZOptics cameras reserve presets 90 to 99 for internal functions, including preset 95 which toggles the camera's on-screen menu. Blocking that range prevents accidental OSD menus from showing up on your livestream.</p>
+                </div>
+                <div class="qa-item">
+                    <h3>Does CamStack need internet access or an account?</h3>
+                    <p>No. CamStack talks directly to your cameras over your local network via UDP port 1259 (and local HTTP-CGI fallback for tracking if needed). There is no login, cloud sync, or telemetry.</p>
+                </div>
+                <div class="qa-item">
+                    <h3>Why is CamStack free?</h3>
+                    <p>We built CamStack for our own church livestream volunteers and decided to share it freely under HarpElle LLC. If you appreciate the care behind it, take a look at our other tools and studio work below.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="sunken-band" aria-label="More from HarpElle and support">
+            <div class="container studio-connect">
+                <div class="connect-head">
+                    <div>
+                        <div class="overline">Built by HarpElle</div>
+                        <h2>More tools and studio work for churches and teams.</h2>
+                    </div>
+                    <a class="btn btn--outline" href="/">Explore HarpElle Studio</a>
+                </div>
+                <div class="connect-grid">
+                    <a class="connect-card" href="https://volunteercal.com">
+                        <div class="overline">Scheduling</div>
+                        <h3>VolunteerCal</h3>
+                        <p>Fair volunteer scheduling for churches and nonprofits, with email confirmations without logins and personal calendar feeds.</p>
+                        <span class="card-go">volunteercal.com →</span>
+                    </a>
+                    <a class="connect-card" href="https://sundaysent.com/#join">
+                        <div class="overline">Sermon media</div>
+                        <h3>SundaySent</h3>
+                        <p>Your sermon, edited and ready to post, with a person at your church approving on their phone before anything goes live.</p>
+                        <span class="card-go">sundaysent.com →</span>
+                    </a>
+                    <a class="connect-card" href="https://refinedmark.com">
+                        <div class="overline">Brand &amp; web studio</div>
+                        <h3>RefinedMark &amp; HarpElle</h3>
+                        <p>Custom brand identity, hand-built websites, and focused apps crafted with the same calm attention to detail.</p>
+                        <span class="card-go">refinedmark.com →</span>
+                    </a>
+                </div>
+                <div class="support-bar">
+                    <p><strong>Support and feedback:</strong> Questions, camera model reports, or setup help? Email <a class="inline-link" href="mailto:jason@harpelle.com?subject=CamStack%201.2%20Support">jason@harpelle.com</a>.</p>
+                    <p class="affiliation-note">Not affiliated with PTZOptics.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <div class="footer-top">
+                <a class="footer-brand" href="/" aria-label="HarpElle home">
+                    <img src="/assets/brand/HarpElle_Primary_Light.svg" alt="HarpElle" height="36">
+                </a>
+                <nav class="footer-links" aria-label="Footer">
+                    <a href="/">HarpElle Studio</a>
+                    <a href="#download">Download 1.2</a>
+                    <a href="#setup">Setup guide</a>
+                    <a href="mailto:jason@harpelle.com?subject=CamStack%201.2%20Support">Support</a>
+                </nav>
+            </div>
+            <div class="footer-bottom">
+                <span>© 2026 HarpElle LLC. All rights reserved.</span>
+                <span>Not affiliated with PTZOptics.</span>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+    (function () {
+        var header = document.getElementById('site-header');
+        var onScroll = function () {
+            header.classList.toggle('is-scrolled', window.scrollY > 8);
+        };
+        window.addEventListener('scroll', onScroll, { passive: true });
+        onScroll();
+    })();
+    </script>
+</body>
+</html>

@@ -1,20 +1,24 @@
 # HarpElle
 HarpElle LLC is an independent product studio. Studio site: https://harpelle.com
 
-## GetVolleyApps (volleyball app family) — https://getvolleyapps.com
+## GetVolleyApps (volleyball app family): https://getvolleyapps.com
 - VolleyTally: courtside volleyball scoreboard for phones and tablets. Free on iPhone, iPad, and Android. https://harpelle.com/volleytally/
-- VolleySignal: live score overlays for volleyball livestreams. https://volleysignal.com
-- VolleyScorer: free volleyball scoreboard for any browser or TV. https://volleyscorer.com
+- VolleySignal: coming soon (waitlist open). Live score overlays for volleyball livestreams. https://volleysignal.com
+- VolleyScorer: free volleyball scoreboard for any browser or TV. No install. https://volleyscorer.com
 
-## Other products
-- VolunteerCal: volunteer scheduling for churches and nonprofits. https://volunteercal.com
-- PARfectPutt: free mini golf digital scorecard, up to 8 players. https://parfectputtapp.com
-- pixpl.us: photo edits in about a minute, or by hand. https://pixpl.us
-- MiniTally: general-purpose live shared counts. https://minitally.com
-- SundaySent: interest signup — your sermon, edited and ready to post. Join the founding churches. https://sundaysent.com/
+## Products
+- CamStack (version 1.2): free, Apple-notarized universal macOS 14+ app for church livestream volunteers controlling 1 to 8 PTZOptics cameras over VISCA over IP (UDP 1259) in a narrow 360pt panel beside Wirecast or OBS. Tested live on Move 4K, Move SE, and Gen 2 NDI|HX; also supports Link 4K and other PTZOptics models. Hold-to-move stop on release, preset overwrites locked in Settings with confirmation, reserved presets 90 to 99 blocked (including preset 95 OSD menu), auto-tracking toggle on Move 4K, Move SE, and Link 4K, and JSON setup export/import. Not affiliated with PTZOptics. Support: jason@harpelle.com. https://harpelle.com/camstack/
+- VolunteerCal: volunteer scheduling for churches and nonprofits. Fair schedules, email confirmations without logins, and calendar feeds. Free tier for small teams. https://volunteercal.com
+- PARfectPutt: verified mini golf course directory and free digital scorecard for up to 8 players on iOS and Android. https://parfectputt.com
+- GetScoreApps: free local-first live scoreboards for sports, games, classrooms, and competitions in any browser or TV. No account. https://getscoreapps.com
+- pixpl.us: photo edits in about a minute, or by hand. No account required. https://pixpl.us
+- MiniTally: general-purpose live shared counts. Share one in five seconds. No accounts, no app store. https://minitally.com
+- DriveLogging (iPhone beta): supervised teen driving hour tracker for families with parent PIN confirmation. Currently in Wisconsin family beta. https://drivelogging.com
+- Vibral (web player live, iOS app in development): ad-free podcast player built around open podcasting standards including chapters, transcripts, and live shows. https://vibralapp.com
+- SundaySent (interest signup): your sermon, edited and ready to post, with a person at your church approving before anything is posted. Join the founding churches. https://sundaysent.com/
 
 ## Services
-- SpokenToBook: talks and sermons edited into books. https://spokentobook.com
-- RefinedMark: brand identity and custom websites. https://refinedmark.com
+- SpokenToBook: sermons, talks, and lectures edited into a book you approve. https://spokentobook.com
+- RefinedMark: brand identity and custom websites built by hand. https://refinedmark.com
 
 Contact: info@harpelle.com

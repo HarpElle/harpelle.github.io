@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="theme-color" content="#F7F5F2">
+    <meta name="robots" content="noindex,follow">
+    <title>Page not found | HarpElle</title>
+    <link rel="icon" href="/assets/brand/favicon.ico" sizes="any">
+    <link rel="icon" href="/assets/brand/favicon-32x32.png" type="image/png" sizes="32x32">
+    <link rel="icon" href="/assets/brand/favicon-16x16.png" type="image/png" sizes="16x16">
+    <link rel="apple-touch-icon" href="/assets/brand/apple-touch-icon.png">
+    <style>
+        @font-face {
+            font-family: 'Plus Jakarta Sans';
+            font-style: normal;
+            font-weight: 400 700;
+            font-display: swap;
+            src: url('/assets/fonts/plus-jakarta-sans-latin.woff2') format('woff2');
+        }
+        @font-face {
+            font-family: 'Zilla Slab';
+            font-style: normal;
+            font-weight: 600;
+            font-display: swap;
+            src: url('/assets/fonts/zilla-slab-latin-600.woff2') format('woff2');
+        }
+        :root {
+            --color-dark-anchor: #35312E;
+            --color-light-foundation: #F7F5F2;
+            --color-mid-neutral-ink: #6F6862;
+            --color-border-hairline: #E3DFD9;
+            --color-dark-hover: #2A2724;
+            --veil-dark: rgba(53, 49, 46, .06);
+        }
+        * { box-sizing: border-box; }
+        body {
+            margin: 0;
+            min-height: 100svh;
+            background: var(--color-light-foundation);
+            color: var(--color-dark-anchor);
+            font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            display: flex;
+            flex-direction: column;
+            -webkit-font-smoothing: antialiased;
+        }
+        a {
+            color: var(--color-dark-anchor);
+            text-decoration: none;
+            transition: background 160ms ease, color 160ms ease;
+        }
+        a:focus-visible {
+            outline: 2px solid var(--color-dark-anchor);
+            outline-offset: 3px;
+            border-radius: 4px;
+        }
+        .header {
+            border-bottom: 1px solid var(--color-border-hairline);
+            padding: 16px 32px;
+        }
+        .header-inner {
+            max-width: 1120px;
+            margin: 0 auto;
+            display: flex;
+            align-items: center;
+        }
+        .header-brand {
+            display: inline-flex;
+            align-items: center;
+            min-height: 44px;
+        }
+        .header-brand img { height: 42px; width: auto; display: block; }
+        main {
+            flex: 1;
+            max-width: 680px;
+            width: 100%;
+            margin: 0 auto;
+            padding: 80px 32px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            gap: 20px;
+            align-items: flex-start;
+        }
+        .overline {
+            font-size: 11px;
+            font-weight: 700;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+            color: var(--color-mid-neutral-ink);
+        }
+        h1 {
+            font-family: 'Zilla Slab', Georgia, serif;
+            font-size: clamp(2.2rem, 5vw, 3.25rem);
+            line-height: 1.1;
+            font-weight: 600;
+            letter-spacing: -0.02em;
+            margin: 0;
+        }
+        p {
+            margin: 0;
+            font-size: 17px;
+            line-height: 1.65;
+            color: var(--color-mid-neutral-ink);
+            max-width: 52ch;
+        }
+        .actions {
+            display: flex;
+            gap: 14px;
+            flex-wrap: wrap;
+            padding-top: 8px;
+        }
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            min-height: 46px;
+            padding: 0 24px;
+            border-radius: 8px;
+            font-size: 14px;
+            font-weight: 600;
+        }
+        .btn--primary {
+            background: var(--color-dark-anchor);
+            color: var(--color-light-foundation);
+        }
+        .btn--primary:hover { background: var(--color-dark-hover); color: var(--color-light-foundation); }
+        .btn--outline { border: 1px solid var(--color-dark-anchor); }
+        .btn--outline:hover { background: var(--veil-dark); }
+        footer {
+            border-top: 1px solid var(--color-border-hairline);
+            padding: 24px 32px;
+            font-size: 13px;
+            color: var(--color-mid-neutral-ink);
+        }
+        .footer-inner {
+            max-width: 1120px;
+            margin: 0 auto;
+        }
+        @media (max-width: 600px) {
+            .header, main, footer { padding-left: 20px; padding-right: 20px; }
+        }
+    </style>
+</head>
+<body>
+    <header class="header">
+        <div class="header-inner">
+            <a class="header-brand" href="/" aria-label="HarpElle home">
+                <img src="/assets/brand/HarpElle_Primary_Light.svg" alt="HarpElle" height="42">
+            </a>
+        </div>
+    </header>
+    <main>
+        <div class="overline">Error 404</div>
+        <h1>That page is not here.</h1>
+        <p>The link may have moved or the address may have a typo. Head back to the studio home or jump straight to CamStack for Mac.</p>
+        <div class="actions">
+            <a class="btn btn--primary" href="/">Go to HarpElle home</a>
+            <a class="btn btn--outline" href="/camstack/">View CamStack</a>
+            <a class="btn btn--outline" href="mailto:info@harpelle.com">Email info@harpelle.com</a>
+        </div>
+    </main>
+    <footer>
+        <div class="footer-inner">© 2026 HarpElle LLC. All rights reserved.</div>
+    </footer>
+</body>
+</html>
