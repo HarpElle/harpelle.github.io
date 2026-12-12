@@ -31,6 +31,7 @@ Plainspoken precision: warm, calm, specific, and human. American English. Senten
 - Search visibility by route class: `/`, `/camstack/`, `/volleytally/`, and `/volleytrack/` legal/help routes indexable; `404.html` `noindex,follow`; internal docs and tooling excluded via `_config.yml`.
 - Dark mode: Light-first (`#F7F5F2`) with intentional Dark Anchor (`#35312E`) contrast bands; no user-toggled dark theme.
 - Pipeline products: Active pipeline products (`DriveLogging` beta, `Vibral` web player / iOS waitlist, `SundaySent` interest signup, `VolleySignal` coming soon) are listed with honest status labels alongside shipped products.
+- Binary downloads: Large app installers (starting with CamStack `.dmg` and `.zip`) are hosted in Cloudflare R2 bucket `harpelle-downloads` and served via custom domain `https://downloads.harpelle.com/<product>/<filename>` instead of committing binaries to git or relying on third-party release hosts (Jason, 2026-12-12).
 
 ## Do not
 - Do not use em dashes in copy, titles, metadata, or `llms.txt`.
