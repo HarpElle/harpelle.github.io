@@ -7,3 +7,6 @@ workers/**/.wrangler/
 
 # Design handoff reference (local only, do not publish)
 design_handoff_studio_home/
+
+# Local agent settings (public repo)
+.codex/

@@ -2,38 +2,52 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>HarpElle — independent product studio | GetVolleyApps, VolunteerCal, PARfectPutt</title>
-    <meta name="description" content="HarpElle is an independent product studio. We build GetVolleyApps (volleyball tools for gyms and coaches), VolunteerCal, PARfectPutt, pixpl.us, MiniTally, and hands-on brand and web work.">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="theme-color" content="#F7F5F2">
+    <title>HarpElle | Independent product studio (GetVolleyApps, CamStack)</title>
+    <meta name="description" content="HarpElle LLC is an independent product studio building GetVolleyApps, CamStack for Mac, VolunteerCal, PARfectPutt, GetScoreApps, pixpl.us, MiniTally, and custom brand and web work.">
     <meta name="robots" content="index,follow,max-image-preview:large">
     <link rel="canonical" href="https://harpelle.com/">
     <meta property="og:type" content="website">
+    <meta property="og:site_name" content="HarpElle">
     <meta property="og:url" content="https://harpelle.com/">
-    <meta property="og:title" content="HarpElle — independent product studio | GetVolleyApps, VolunteerCal, PARfectPutt">
-    <meta property="og:description" content="HarpElle is an independent product studio. We build GetVolleyApps (volleyball tools for gyms and coaches), VolunteerCal, PARfectPutt, pixpl.us, MiniTally, and hands-on brand and web work.">
+    <meta property="og:title" content="HarpElle | Independent product studio (GetVolleyApps, CamStack)">
+    <meta property="og:description" content="HarpElle LLC is an independent product studio building GetVolleyApps, CamStack for Mac, VolunteerCal, PARfectPutt, GetScoreApps, pixpl.us, MiniTally, and custom brand and web work.">
     <meta property="og:image" content="https://harpelle.com/assets/brand/og-image.png">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="HarpElle logo and tagline: Thoughtfully built. Every time.">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="HarpElle — independent product studio | GetVolleyApps, VolunteerCal, PARfectPutt">
-    <meta name="twitter:description" content="HarpElle is an independent product studio. We build GetVolleyApps (volleyball tools for gyms and coaches), VolunteerCal, PARfectPutt, pixpl.us, MiniTally, and hands-on brand and web work.">
+    <meta name="twitter:title" content="HarpElle | Independent product studio (GetVolleyApps, CamStack)">
+    <meta name="twitter:description" content="HarpElle LLC is an independent product studio building GetVolleyApps, CamStack for Mac, VolunteerCal, PARfectPutt, GetScoreApps, pixpl.us, MiniTally, and custom brand and web work.">
     <meta name="twitter:image" content="https://harpelle.com/assets/brand/og-image.png">
+    <meta name="twitter:image:alt" content="HarpElle logo and tagline: Thoughtfully built. Every time.">
     <link rel="icon" href="/assets/brand/favicon.ico" sizes="any">
     <link rel="icon" href="/assets/brand/favicon-32x32.png" type="image/png" sizes="32x32">
     <link rel="icon" href="/assets/brand/favicon-16x16.png" type="image/png" sizes="16x16">
     <link rel="apple-touch-icon" href="/assets/brand/apple-touch-icon.png">
+    <link rel="manifest" href="/manifest.webmanifest">
     <link rel="preload" href="/assets/fonts/zilla-slab-latin-600.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/assets/fonts/zilla-slab-latin-300-italic.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="preload" href="/assets/fonts/plus-jakarta-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
       "@graph": [
         {
+          "@type": "WebSite",
+          "@id": "https://harpelle.com/#website",
+          "name": "HarpElle",
+          "url": "https://harpelle.com/",
+          "description": "Studio home for HarpElle LLC, an independent product studio.",
+          "publisher": { "@id": "https://harpelle.com/#organization" }
+        },
+        {
           "@type": "Organization",
           "@id": "https://harpelle.com/#organization",
           "name": "HarpElle LLC",
           "alternateName": "HarpElle",
-          "description": "HarpElle LLC is an independent product studio building apps and services.",
+          "description": "HarpElle LLC is an independent product studio building apps, tools, and brand and web services.",
           "url": "https://harpelle.com/",
           "logo": "https://harpelle.com/assets/brand/android-chrome-512x512.png",
           "email": "info@harpelle.com",
@@ -48,9 +62,13 @@
             "https://volleysignal.com/",
             "https://volleyscorer.com/",
             "https://volunteercal.com/",
-            "https://parfectputtapp.com/",
+            "https://parfectputt.com/",
+            "https://getscoreapps.com/",
             "https://pixpl.us/",
             "https://minitally.com/",
+            "https://drivelogging.com/",
+            "https://vibralapp.com/",
+            "https://sundaysent.com/",
             "https://spokentobook.com/",
             "https://refinedmark.com/"
           ]
@@ -78,12 +96,12 @@
           "@id": "https://volleysignal.com/#app",
           "name": "VolleySignal",
           "url": "https://volleysignal.com/",
-          "description": "Live score overlays for volleyball livestreams.",
+          "description": "Live score overlays for volleyball livestreams. Currently in development with a public waitlist.",
           "applicationCategory": "SportsApplication",
           "publisher": { "@id": "https://harpelle.com/#organization" }
         },
         {
-          "@type": "SoftwareApplication",
+          "@type": "WebApplication",
           "@id": "https://volleyscorer.com/#app",
           "name": "VolleyScorer",
           "url": "https://volleyscorer.com/",
@@ -94,23 +112,46 @@
           "publisher": { "@id": "https://harpelle.com/#organization" }
         },
         {
-          "@type": "WebApplication",
+          "@type": "SoftwareApplication",
+          "@id": "https://harpelle.com/camstack/#app",
+          "name": "CamStack",
+          "url": "https://harpelle.com/camstack/",
+          "softwareVersion": "1.2",
+          "description": "Free Apple-notarized universal macOS app for church livestream volunteers controlling 1 to 8 PTZOptics cameras over VISCA over IP.",
+          "applicationCategory": "MultimediaApplication",
+          "operatingSystem": "macOS 14+",
+          "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+          "publisher": { "@id": "https://harpelle.com/#organization" }
+        },
+        {
+          "@type": "SoftwareApplication",
           "@id": "https://volunteercal.com/#app",
           "name": "VolunteerCal",
           "url": "https://volunteercal.com/",
           "description": "Volunteer scheduling for churches and nonprofits.",
           "applicationCategory": "BusinessApplication",
-          "operatingSystem": "Web",
+          "operatingSystem": "Web, iOS, Android",
           "publisher": { "@id": "https://harpelle.com/#organization" }
         },
         {
           "@type": "SoftwareApplication",
-          "@id": "https://parfectputtapp.com/#app",
+          "@id": "https://parfectputt.com/#app",
           "name": "PARfectPutt",
-          "url": "https://parfectputtapp.com/",
-          "description": "A free digital scorecard for mini golf.",
+          "url": "https://parfectputt.com/",
+          "description": "A verified mini golf course directory and free digital scorecard for up to 8 players.",
           "applicationCategory": "SportsApplication",
           "operatingSystem": "iOS, Android",
+          "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+          "publisher": { "@id": "https://harpelle.com/#organization" }
+        },
+        {
+          "@type": "WebApplication",
+          "@id": "https://getscoreapps.com/#app",
+          "name": "GetScoreApps",
+          "url": "https://getscoreapps.com/",
+          "description": "Free local-first live scoreboards for sports, games, classrooms, and competitions in any browser or TV.",
+          "applicationCategory": "SportsApplication",
+          "operatingSystem": "Web",
           "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
           "publisher": { "@id": "https://harpelle.com/#organization" }
         },
@@ -129,9 +170,31 @@
           "@id": "https://minitally.com/#app",
           "name": "MiniTally",
           "url": "https://minitally.com/",
-          "description": "General-purpose live shared counts.",
+          "description": "General-purpose live shared counts in any browser.",
           "applicationCategory": "UtilitiesApplication",
           "operatingSystem": "Web",
+          "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+          "publisher": { "@id": "https://harpelle.com/#organization" }
+        },
+        {
+          "@type": "SoftwareApplication",
+          "@id": "https://drivelogging.com/#app",
+          "name": "DriveLogging",
+          "url": "https://drivelogging.com/",
+          "description": "Supervised teen driving hour tracker for families with parent PIN verification. Currently in iPhone beta.",
+          "applicationCategory": "UtilitiesApplication",
+          "operatingSystem": "iOS",
+          "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+          "publisher": { "@id": "https://harpelle.com/#organization" }
+        },
+        {
+          "@type": "SoftwareApplication",
+          "@id": "https://vibralapp.com/#app",
+          "name": "Vibral",
+          "url": "https://vibralapp.com/",
+          "description": "Ad-free podcast player supporting open podcasting standards including chapters, transcripts, and live shows. Web player live; iOS app in development.",
+          "applicationCategory": "MultimediaApplication",
+          "operatingSystem": "Web, iOS",
           "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
           "publisher": { "@id": "https://harpelle.com/#organization" }
         },
@@ -141,12 +204,17 @@
           "name": "HarpElle studio offerings",
           "itemListElement": [
             { "@type": "ListItem", "position": 1, "name": "GetVolleyApps", "url": "https://getvolleyapps.com/" },
-            { "@type": "ListItem", "position": 2, "name": "VolunteerCal", "url": "https://volunteercal.com/" },
-            { "@type": "ListItem", "position": 3, "name": "PARfectPutt", "url": "https://parfectputtapp.com/" },
-            { "@type": "ListItem", "position": 4, "name": "pixpl.us", "url": "https://pixpl.us/" },
-            { "@type": "ListItem", "position": 5, "name": "MiniTally", "url": "https://minitally.com/" },
-            { "@type": "ListItem", "position": 6, "name": "SpokenToBook", "url": "https://spokentobook.com/" },
-            { "@type": "ListItem", "position": 7, "name": "RefinedMark", "url": "https://refinedmark.com/" }
+            { "@type": "ListItem", "position": 2, "name": "CamStack", "url": "https://harpelle.com/camstack/" },
+            { "@type": "ListItem", "position": 3, "name": "VolunteerCal", "url": "https://volunteercal.com/" },
+            { "@type": "ListItem", "position": 4, "name": "PARfectPutt", "url": "https://parfectputt.com/" },
+            { "@type": "ListItem", "position": 5, "name": "GetScoreApps", "url": "https://getscoreapps.com/" },
+            { "@type": "ListItem", "position": 6, "name": "pixpl.us", "url": "https://pixpl.us/" },
+            { "@type": "ListItem", "position": 7, "name": "MiniTally", "url": "https://minitally.com/" },
+            { "@type": "ListItem", "position": 8, "name": "DriveLogging", "url": "https://drivelogging.com/" },
+            { "@type": "ListItem", "position": 9, "name": "Vibral", "url": "https://vibralapp.com/" },
+            { "@type": "ListItem", "position": 10, "name": "SundaySent", "url": "https://sundaysent.com/" },
+            { "@type": "ListItem", "position": 11, "name": "SpokenToBook", "url": "https://spokentobook.com/" },
+            { "@type": "ListItem", "position": 12, "name": "RefinedMark", "url": "https://refinedmark.com/" }
           ]
         }
       ]
@@ -167,6 +235,13 @@
             font-weight: 400 700;
             font-display: swap;
             src: url('/assets/fonts/plus-jakarta-sans-latin-italic.woff2') format('woff2');
+        }
+        @font-face {
+            font-family: 'Plus Jakarta Sans Fallback';
+            src: local('Arial');
+            ascent-override: 103.80%;
+            descent-override: 22.20%;
+            line-gap-override: 0%;
         }
         @font-face {
             font-family: 'Zilla Slab';
@@ -196,6 +271,13 @@
             font-display: swap;
             src: url('/assets/fonts/zilla-slab-latin-600.woff2') format('woff2');
         }
+        @font-face {
+            font-family: 'Zilla Slab Fallback';
+            src: local('Georgia');
+            ascent-override: 93%;
+            descent-override: 27%;
+            line-gap-override: 0%;
+        }
 
         /* ---- Tokens (HarpElle "Balanced Craft") ---- */
         :root {
@@ -213,12 +295,16 @@
             --color-dark-card: #3B3733;
             --color-light-hover: #ECE9E4;
             --veil-dark: rgba(53, 49, 46, .06);
-            --font-display: 'Zilla Slab', Georgia, serif;
-            --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            --font-display: 'Zilla Slab', 'Zilla Slab Fallback', Georgia, serif;
+            --font-sans: 'Plus Jakarta Sans', 'Plus Jakarta Sans Fallback', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
             --shadow-card: 0 1px 3px rgba(53, 49, 46, .08);
             --shadow-raised: 0 4px 12px rgba(53, 49, 46, .12);
             --shadow-overlay: 0 12px 32px rgba(53, 49, 46, .18);
             --max-width: 1120px;
+        }
+
+        @media (prefers-reduced-motion: no-preference) {
+            @view-transition { navigation: auto; }
         }
 
         * { box-sizing: border-box; }
@@ -239,6 +325,16 @@
             transition: color 160ms ease, background 160ms ease, transform 160ms ease, box-shadow 160ms ease;
         }
         a:hover { color: var(--color-dark-hover); }
+        a:focus-visible,
+        button:focus-visible {
+            outline: 2px solid var(--color-dark-anchor);
+            outline-offset: 3px;
+            border-radius: 4px;
+        }
+        .family-band a:focus-visible,
+        .family-band button:focus-visible {
+            outline-color: var(--color-light-foundation);
+        }
         img { display: block; }
         .container { max-width: var(--max-width); margin: 0 auto; }
 
@@ -246,9 +342,12 @@
             position: absolute;
             left: -9999px;
             top: 0;
+            display: inline-flex;
+            align-items: center;
+            min-height: 44px;
             background: var(--color-dark-anchor);
             color: var(--color-light-foundation);
-            padding: 10px 16px;
+            padding: 10px 18px;
             border-radius: 0 0 8px 0;
             font-size: 14px;
             font-weight: 600;
@@ -270,7 +369,7 @@
             align-items: center;
             white-space: nowrap;
             flex-shrink: 0;
-            height: 46px;
+            min-height: 46px;
             padding: 0 26px;
             border-radius: 8px;
             font-size: 14px;
@@ -308,17 +407,19 @@
             display: flex;
             align-items: center;
             justify-content: space-between;
-            padding: 16px 32px;
+            gap: 16px;
+            padding: 16px max(32px, env(safe-area-inset-right)) 16px max(32px, env(safe-area-inset-left));
         }
         .header-brand {
             display: inline-flex;
             align-items: center;
             min-height: 44px;
+            flex-shrink: 0;
         }
-        .header-logo { height: 42px; }
+        .header-logo { height: 42px; width: auto; }
         .site-nav {
             display: flex;
-            gap: 32px;
+            gap: 28px;
             align-items: center;
             font-size: 14px;
             font-weight: 600;
@@ -368,6 +469,7 @@
             font-weight: 600;
             letter-spacing: -0.02em;
             margin: 0;
+            text-wrap: balance;
         }
         .hero h1 .accent-line {
             font-weight: 300;
@@ -397,10 +499,12 @@
         }
         .map-card .overline { padding-bottom: 12px; }
         .map-row {
-            display: flex;
+            display: grid;
+            grid-template-columns: 20px auto minmax(0, 1fr) auto;
             align-items: baseline;
-            gap: 14px;
+            column-gap: 14px;
             padding: 14px 12px;
+            min-height: 48px;
             border-radius: 8px;
             margin: 0 -12px;
         }
@@ -410,11 +514,10 @@
             font-weight: 600;
             color: var(--color-mid-neutral-ink);
             width: 20px;
-            flex-shrink: 0;
         }
         .map-name { font-weight: 600; font-size: 15px; white-space: nowrap; }
-        .map-role { font-size: 14px; color: var(--color-mid-neutral-ink); }
-        .map-arrow { margin-left: auto; color: var(--color-pink-accent-ink); font-weight: 600; }
+        .map-role { font-size: 14px; color: var(--color-mid-neutral-ink); min-width: 0; }
+        .map-arrow { color: var(--color-pink-accent-ink); font-weight: 600; justify-self: end; }
         .map-row:hover .map-arrow { color: var(--color-dark-anchor); }  /* pink ink is 2.99:1 on the veil */
         .map-divider { border-top: 1px solid var(--color-border-hairline); }
 
@@ -457,7 +560,7 @@
         }
         .family-grid {
             display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+            grid-template-columns: repeat(3, minmax(0, 1fr));
             gap: 20px;
         }
         .family-cell {
@@ -528,7 +631,15 @@
             min-width: min(280px, 100%);
             text-wrap: pretty;
         }
-        .list-link { font-size: 14px; font-weight: 600; padding: 12px 0; }
+        .list-link {
+            display: inline-flex;
+            align-items: center;
+            min-height: 44px;
+            font-size: 14px;
+            font-weight: 600;
+            padding: 10px 0;
+            white-space: nowrap;
+        }
 
         /* ---- Studio CTA band ---- */
         .studio-band { background: var(--color-surface-sunken); }
@@ -540,7 +651,7 @@
             align-items: center;
             text-align: center;
         }
-        .studio-monogram { height: 60px; }
+        .studio-monogram { height: 60px; width: 60px; }
         .studio-inner h2 {
             font-family: var(--font-display);
             font-size: 36px;
@@ -568,6 +679,7 @@
             font-style: italic;
             font-weight: 300;
             font-size: 22px;
+            line-height: 1.4;
             color: var(--color-dark-anchor);
         }
 
@@ -591,14 +703,14 @@
             gap: 16px;
             max-width: 280px;
         }
-        .footer-brand img { height: 40px; align-self: flex-start; }
+        .footer-brand img { height: 40px; width: auto; align-self: flex-start; }
         .footer-brand p {
             margin: 0;
             font-size: 14px;
             line-height: 1.6;
             color: var(--color-mid-neutral-ink);
         }
-        .footer-cols { display: flex; gap: 64px; flex-wrap: wrap; }
+        .footer-cols { display: flex; gap: 56px; flex-wrap: wrap; }
         .footer-col {
             display: flex;
             flex-direction: column;
@@ -610,6 +722,7 @@
             display: inline-flex;
             align-items: center;
             align-self: flex-start;
+            min-width: 44px;
             min-height: 44px;
         }
         .footer-bottom {
@@ -621,8 +734,8 @@
 
         /* ---- Responsive ---- */
         @media (max-width: 720px) {
-            .header-inner { padding: 12px 24px; }
-            .site-nav { gap: 20px; }
+            .header-inner { padding: 12px max(24px, env(safe-area-inset-right)) 12px max(24px, env(safe-area-inset-left)); }
+            .site-nav { gap: 18px; }
             .hero { padding: 56px 24px 64px; gap: 48px; }
             .hero h1 { font-size: 44px; }
             .family-inner { padding: 56px 24px 64px; }
@@ -630,13 +743,46 @@
             .list-section { padding: 56px 24px 32px; }
             .list-section--services { padding: 32px 24px 56px; }
             .list-section h2 { font-size: 30px; }
+            .list-row { gap: 12px 24px; }
             .studio-inner { padding: 64px 24px; }
             .studio-inner h2 { font-size: 30px; }
             .footer-inner { padding: 48px 24px 32px; }
             .footer-top, .footer-cols { gap: 40px; }
         }
+        @media (max-width: 680px) {
+            .family-grid { grid-template-columns: 1fr; }
+        }
         @media (max-width: 620px) {
-            .site-nav a.nav-anchor { display: none; }
+            .site-nav { gap: 14px; }
+            .site-nav a.nav-secondary { display: none; }
+        }
+        @media (max-width: 520px) {
+            .header-inner { padding: 12px max(16px, env(safe-area-inset-right)) 12px max(16px, env(safe-area-inset-left)); }
+            .header-logo { height: 36px; }
+            .map-card { padding: 24px 20px; }
+            .map-row {
+                grid-template-columns: 20px minmax(0, 1fr) auto;
+                align-items: center;
+                column-gap: 12px;
+                row-gap: 2px;
+                padding: 12px 10px;
+                margin: 0 -10px;
+            }
+            .map-index { grid-column: 1; grid-row: 1; }
+            .map-name { grid-column: 2; grid-row: 1; white-space: normal; }
+            .map-role { grid-column: 2; grid-row: 2; }
+            .map-arrow { grid-column: 3; grid-row: 1 / span 2; align-self: center; }
+        }
+        @media (max-width: 380px) {
+            .hero, .family-inner, .list-section, .studio-inner, .footer-inner {
+                padding-left: 16px;
+                padding-right: 16px;
+            }
+            .site-nav { gap: 10px; font-size: 13px; }
+            .nav-contact { padding: 0 12px; }
+        }
+        @media (max-width: 355px) {
+            .site-nav a.nav-compact-hide { display: none; }
         }
     </style>
 </head>
@@ -649,10 +795,11 @@
                 <img class="header-logo" src="/assets/brand/HarpElle_Primary_Light.svg" alt="HarpElle" height="42">
             </a>
             <nav class="site-nav" aria-label="Primary">
-                <a class="nav-anchor" href="#volleyball">Volleyball</a>
-                <a class="nav-anchor" href="#products">Products</a>
-                <a class="nav-anchor" href="#services">Services</a>
-                <a class="nav-anchor" href="#studio">Studio</a>
+                <a class="nav-secondary" href="#volleyball">Volleyball</a>
+                <a class="nav-primary nav-compact-hide" href="#products">Products</a>
+                <a class="nav-primary" href="/camstack/">CamStack</a>
+                <a class="nav-secondary" href="#services">Services</a>
+                <a class="nav-secondary" href="#studio">Studio</a>
                 <a class="nav-contact" href="mailto:info@harpelle.com">Contact</a>
             </nav>
         </div>
@@ -662,7 +809,7 @@
         <section class="container hero" aria-label="Introduction">
             <div class="hero-copy">
                 <h1 data-reveal>Thoughtfully built.<br><span class="accent-line">Every time.</span></h1>
-                <p class="hero-body" data-reveal data-reveal-delay="70">HarpElle is an independent product studio. Volleyball apps for gyms and coaches, volunteer scheduling, a mini golf scorecard, and hands-on brand and web work.</p>
+                <p class="hero-body" data-reveal data-reveal-delay="70">HarpElle is an independent product studio. We build volleyball apps for gyms and coaches, free Mac camera control for churches, volunteer scheduling, a mini golf scorecard, and hands-on brand and web work.</p>
                 <div class="hero-actions" data-reveal data-reveal-delay="140">
                     <a class="btn btn--primary" href="#volleyball">See the work</a>
                     <a class="btn btn--outline" href="#studio">Work with us</a>
@@ -673,26 +820,33 @@
                 <a class="map-row" href="#volleyball">
                     <span class="map-index">01</span>
                     <span class="map-name">GetVolleyApps</span>
-                    <span class="map-role">three volleyball tools, one family</span>
+                    <span class="map-role">volleyball tools, one family</span>
+                    <span class="map-arrow" aria-hidden="true">→</span>
+                </a>
+                <div class="map-divider"></div>
+                <a class="map-row" href="/camstack/">
+                    <span class="map-index">02</span>
+                    <span class="map-name">CamStack</span>
+                    <span class="map-role">free Mac PTZ camera control</span>
                     <span class="map-arrow" aria-hidden="true">→</span>
                 </a>
                 <div class="map-divider"></div>
                 <a class="map-row" href="#products">
-                    <span class="map-index">02</span>
+                    <span class="map-index">03</span>
                     <span class="map-name">VolunteerCal</span>
                     <span class="map-role">volunteer scheduling</span>
                     <span class="map-arrow" aria-hidden="true">→</span>
                 </a>
                 <div class="map-divider"></div>
                 <a class="map-row" href="#products">
-                    <span class="map-index">03</span>
+                    <span class="map-index">04</span>
                     <span class="map-name">PARfectPutt</span>
-                    <span class="map-role">mini golf scorecard</span>
+                    <span class="map-role">mini golf courses and scorecard</span>
                     <span class="map-arrow" aria-hidden="true">→</span>
                 </a>
                 <div class="map-divider"></div>
                 <a class="map-row" href="#services">
-                    <span class="map-index">04</span>
+                    <span class="map-index">05</span>
                     <span class="map-name">Two services</span>
                     <span class="map-role">SpokenToBook, RefinedMark</span>
                     <span class="map-arrow" aria-hidden="true">→</span>
@@ -711,16 +865,16 @@
                     <a class="btn btn--light" href="https://getvolleyapps.com">Visit getvolleyapps.com</a>
                 </div>
                 <div class="family-grid">
-                    <a class="family-cell" href="https://harpelle.com/volleytally/" data-reveal>
+                    <a class="family-cell" href="/volleytally/" data-reveal>
                         <span class="overline overline--pink">Score</span>
                         <span class="app-name">VolleyTally</span>
                         <span class="app-desc">Courtside scoreboard for phones and tablets. Free on iPhone, iPad, and Android.</span>
                         <span class="app-link">Learn more →</span>
                     </a>
                     <a class="family-cell" href="https://volleysignal.com" data-reveal data-reveal-delay="80">
-                        <span class="overline overline--pink">Stream</span>
+                        <span class="overline overline--pink">Stream · Coming soon</span>
                         <span class="app-name">VolleySignal</span>
-                        <span class="app-desc">Live score overlays for volleyball streams.</span>
+                        <span class="app-desc">Live score overlays for volleyball streams. Join the waitlist.</span>
                         <span class="app-link">volleysignal.com →</span>
                     </a>
                     <a class="family-cell" href="https://volleyscorer.com" data-reveal data-reveal-delay="160">
@@ -741,10 +895,18 @@
             <div class="list-rows">
                 <div class="list-row" data-reveal>
                     <div class="list-name">
-                        <div class="name">VolunteerCal</div>
-                        <div class="kind">SaaS</div>
+                        <div class="name">CamStack</div>
+                        <div class="kind">Free Mac app</div>
                     </div>
-                    <p class="list-desc">Volunteer scheduling for churches and nonprofits. Fair schedules, email confirmations without logins, calendar feeds. Free tier for small teams.</p>
+                    <p class="list-desc">PTZOptics camera control for church livestream volunteers. Sits beside Wirecast or OBS in a 360pt panel, controls 1 to 8 cameras over VISCA over IP, stops on release, and locks preset overwrites.</p>
+                    <a class="list-link" href="/camstack/">View CamStack →</a>
+                </div>
+                <div class="list-row" data-reveal>
+                    <div class="list-name">
+                        <div class="name">VolunteerCal</div>
+                        <div class="kind">Web app</div>
+                    </div>
+                    <p class="list-desc">Volunteer scheduling for churches and nonprofits. Fair schedules, email confirmations without logins, and calendar feeds. Free tier for small teams.</p>
                     <a class="list-link" href="https://volunteercal.com">volunteercal.com →</a>
                 </div>
                 <div class="list-row" data-reveal>
@@ -752,8 +914,16 @@
                         <div class="name">PARfectPutt</div>
                         <div class="kind">Free app</div>
                     </div>
-                    <p class="list-desc">A free digital scorecard for mini golf. Up&nbsp;to&nbsp;8&nbsp;players, live round sharing, recap&nbsp;cards. On the App&nbsp;Store and Google&nbsp;Play.</p>
-                    <a class="list-link" href="https://parfectputtapp.com">parfectputtapp.com →</a>
+                    <p class="list-desc">A mini golf course directory and free digital scorecard. Up to 8 players, live round sharing, and recap cards on the App Store and Google Play.</p>
+                    <a class="list-link" href="https://parfectputt.com">parfectputt.com →</a>
+                </div>
+                <div class="list-row" data-reveal>
+                    <div class="list-name">
+                        <div class="name">GetScoreApps</div>
+                        <div class="kind">Free web</div>
+                    </div>
+                    <p class="list-desc">Open-ended live scoreboards for sports, games, classrooms, and competitions. Open in any browser and send a live view to a TV or phone with no account.</p>
+                    <a class="list-link" href="https://getscoreapps.com">getscoreapps.com →</a>
                 </div>
                 <div class="list-row" data-reveal>
                     <div class="list-name">
@@ -768,15 +938,31 @@
                         <div class="name">MiniTally</div>
                         <div class="kind">Free web</div>
                     </div>
-                    <p class="list-desc">General-purpose live shared counts. Share one in five&nbsp;seconds. No accounts, no app store.</p>
+                    <p class="list-desc">General-purpose live shared counts. Share one in five seconds. No accounts, no app store.</p>
                     <a class="list-link" href="https://minitally.com">minitally.com →</a>
+                </div>
+                <div class="list-row" data-reveal>
+                    <div class="list-name">
+                        <div class="name">DriveLogging</div>
+                        <div class="kind">iPhone beta</div>
+                    </div>
+                    <p class="list-desc">Supervised teen driving hour tracker for families. Hold Start, put the phone down, and confirm each drive with a parent PIN. Currently in Wisconsin family beta.</p>
+                    <a class="list-link" href="https://drivelogging.com">drivelogging.com →</a>
+                </div>
+                <div class="list-row" data-reveal>
+                    <div class="list-name">
+                        <div class="name">Vibral</div>
+                        <div class="kind">Web live · iOS waitlist</div>
+                    </div>
+                    <p class="list-desc">Ad-free podcast player built around open podcasting standards: chapters, transcripts, and live shows. Web player live now, with the iOS app in development.</p>
+                    <a class="list-link" href="https://vibralapp.com">vibralapp.com →</a>
                 </div>
                 <div class="list-row" data-reveal>
                     <div class="list-name">
                         <div class="name">SundaySent</div>
                         <div class="kind">Interest signup</div>
                     </div>
-                    <p class="list-desc">Your sermon, edited and ready to post. A&nbsp;person at your church approves before anything is posted. Join&nbsp;the&nbsp;founding&nbsp;churches.</p>
+                    <p class="list-desc">Your sermon, edited and ready to post. A person at your church approves before anything is posted. Join the founding churches.</p>
                     <a class="list-link" href="https://sundaysent.com/#join">sundaysent.com →</a>
                 </div>
             </div>
@@ -791,6 +977,7 @@
                 <div class="list-row" data-reveal>
                     <div class="list-name">
                         <div class="name">SpokenToBook</div>
+                        <div class="kind">Book service</div>
                     </div>
                     <p class="list-desc">Your sermons, talks, or lectures, edited into a book you approve. Your voice, your name on the cover.</p>
                     <a class="list-link" href="https://spokentobook.com">spokentobook.com →</a>
@@ -798,6 +985,7 @@
                 <div class="list-row" data-reveal>
                     <div class="list-name">
                         <div class="name">RefinedMark</div>
+                        <div class="kind">Brand and web</div>
                     </div>
                     <p class="list-desc">Brand identity and websites, built by hand. One point of contact from discovery to delivery.</p>
                     <a class="list-link" href="https://refinedmark.com">refinedmark.com →</a>
@@ -807,7 +995,7 @@
 
         <section id="studio" class="studio-band">
             <div class="container studio-inner">
-                <img class="studio-monogram" src="/assets/brand/HarpElle_Monogram_FullColor_Dark.svg" alt="" data-reveal>
+                <img class="studio-monogram" src="/assets/brand/HarpElle_Monogram_FullColor_Dark.svg" alt="" width="60" height="60" data-reveal>
                 <h2 data-reveal data-reveal-delay="70">Need something built?</h2>
                 <p class="studio-body" data-reveal data-reveal-delay="140">We take on a small number of brand, web, and custom app projects each year. If you have something in mind, tell us what you're building. No forms, no pitch calls, just a conversation.</p>
                 <div class="studio-actions" data-reveal data-reveal-delay="210">
@@ -830,16 +1018,20 @@
                     <div class="footer-col">
                         <div class="overline">Volleyball</div>
                         <a href="https://getvolleyapps.com">GetVolleyApps</a>
-                        <a href="https://harpelle.com/volleytally/">VolleyTally</a>
+                        <a href="/volleytally/">VolleyTally</a>
                         <a href="https://volleysignal.com">VolleySignal</a>
                         <a href="https://volleyscorer.com">VolleyScorer</a>
                     </div>
                     <div class="footer-col">
                         <div class="overline">Products</div>
+                        <a href="/camstack/">CamStack</a>
                         <a href="https://volunteercal.com">VolunteerCal</a>
-                        <a href="https://parfectputtapp.com">PARfectPutt</a>
+                        <a href="https://parfectputt.com">PARfectPutt</a>
+                        <a href="https://getscoreapps.com">GetScoreApps</a>
                         <a href="https://pixpl.us">pixpl.us</a>
                         <a href="https://minitally.com">MiniTally</a>
+                        <a href="https://drivelogging.com">DriveLogging</a>
+                        <a href="https://vibralapp.com">Vibral</a>
                         <a href="https://sundaysent.com/#join">SundaySent</a>
                     </div>
                     <div class="footer-col">
@@ -867,29 +1059,49 @@
         window.addEventListener('scroll', onScroll, { passive: true });
         onScroll();
 
-        // Scroll-settle reveals. The hidden state is applied from JS only so
+        // Scroll-settle reveals. Hidden state is applied from JS only so
         // no-JS visitors, crawlers, and reduced-motion users see full content.
         if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
         if (!('IntersectionObserver' in window)) return;
         var els = Array.prototype.slice.call(document.querySelectorAll('[data-reveal]'));
-        els.forEach(function (el) {
-            el.style.opacity = '0';
-            el.style.transform = 'translateY(16px)';
-        });
+        var reveal = function (el, useDelay) {
+            if (el.dataset.revealed === '1') return;
+            el.dataset.revealed = '1';
+            var delay = useDelay ? Number(el.dataset.revealDelay || 0) : 0;
+            el.style.transition = 'opacity 560ms ease ' + delay + 'ms, transform 560ms cubic-bezier(.22,.61,.36,1) ' + delay + 'ms';
+            requestAnimationFrame(function () {
+                el.style.opacity = '1';
+                el.style.transform = 'translateY(0)';
+            });
+            io.unobserve(el);
+        };
+        var revealInView = function () {
+            var cutoff = window.innerHeight + 60;
+            els.forEach(function (el) {
+                if (el.dataset.revealed === '1') return;
+                if (el.getBoundingClientRect().top <= cutoff) reveal(el, false);
+            });
+        };
         var io = new IntersectionObserver(function (entries) {
             entries.forEach(function (entry) {
-                if (!entry.isIntersecting) return;
-                var el = entry.target;
-                var delay = Number(el.dataset.revealDelay || 0);
-                el.style.transition = 'opacity 560ms ease ' + delay + 'ms, transform 560ms cubic-bezier(.22,.61,.36,1) ' + delay + 'ms';
-                requestAnimationFrame(function () {
-                    el.style.opacity = '1';
-                    el.style.transform = 'translateY(0)';
-                });
-                io.unobserve(el);
+                if (entry.isIntersecting) reveal(entry.target, true);
             });
-        }, { threshold: 0.12 });
-        els.forEach(function (el) { io.observe(el); });
+        }, { threshold: 0.01, rootMargin: '0px 0px 80px 0px' });
+
+        els.forEach(function (el) {
+            if (el.getBoundingClientRect().top <= window.innerHeight * 0.95) {
+                el.dataset.revealed = '1';
+                return;
+            }
+            el.style.opacity = '0';
+            el.style.transform = 'translateY(16px)';
+            io.observe(el);
+        });
+
+        window.addEventListener('scroll', revealInView, { passive: true });
+        window.addEventListener('hashchange', function () {
+            setTimeout(revealInView, 120);
+        });
     })();
     </script>
 </body>

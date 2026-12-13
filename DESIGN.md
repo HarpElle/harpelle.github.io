@@ -329,10 +329,10 @@ The studio home is a single static page; components live inline in
 - **Family band cards:** Dark Card on Dark Anchor band, 12px radius, 24px
   padding; overlines in Pink Accent (4.53:1 on Dark Card), descriptions in
   Soft-on-Dark; hover lifts 2px with the warm near-black shadow.
+- **Focus outlines:** visible 2px Dark Anchor (`#35312E`) outline with 3px offset on light surfaces, and Light Foundation (`#F7F5F2`) outline inside dark bands (`:focus-visible`).
 - **List rows (products/services):** hairline-divided rows, 24px vertical
   padding; name 18px/600 Dark Anchor, kind caption and description in
-  Secondary Ink. The trailing link carries 12px vertical padding so the target
-  clears 44px without moving the row.
+  Secondary Ink. The trailing link uses `display: inline-flex; align-items: center; min-height: 44px` so the target clears 44px on every viewport without moving the row.
 - **Footer:** hairline top border, overline column heads in Secondary Ink,
   links in Dark Anchor weight 400–600. Each link is a 44px-tall row and the
   column gap is 0 — the target height *is* the vertical rhythm, so link lists
@@ -443,6 +443,9 @@ components:
   Ellianna. Never redraw, recolor, or re-case the marks (always "HarpElle").
 
 ## Changelog
+
+**2026-12-12: CamStack showcase, accessibility, and SEO pass (`feat/harpelle-refresh-camstack`).**
+Added `/camstack/` (Balanced Craft showcase and download page), custom `/404.html`, `manifest.webmanifest`, and root `SITE.md`. Updated `index.html` with `:focus-visible` outlines (Dark Anchor on light, Light Foundation on dark), 44px minimum height on `.list-link` and `.skip-link`, responsive `.map-row` stacking under 520px (fixing 9px overflow at 320px), 3-column `.family-grid` at 768px tablet, hardened `[data-reveal]` scroll reveals, metric-matched font fallbacks, `parfectputt.com` links, and active pipeline products (`CamStack`, `GetScoreApps`, `DriveLogging`, `Vibral`). Moved `assets/css/harpelle-site.css` and all `/volleytally/` and `/volleytrack/` subpages to self-hosted WOFF2 fonts, fixed legal page contrast (`#6F6862` body text, `#35312E` underlined links), and stripped em dashes from all public pages and `llms.txt`.
 
 **2026-11-21 — inks ratified.** Jason approved both ink hexes on the
 condition that an independent review agreed. It did: `#6F6862` keeps Mid

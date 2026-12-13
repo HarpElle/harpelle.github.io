@@ -7,7 +7,7 @@
     --track-card: var(--he-surface);
     --track-text: var(--he-dark);
     --track-text-2: rgba(53, 49, 46, 0.72);
-    --track-text-3: var(--he-neutral);
+    --track-text-3: var(--he-neutral-ink);
     --track-border: var(--he-border);
     --track-dark: var(--he-dark);
     --track-success: #2F7D4F;
@@ -107,7 +107,7 @@ h1 {
 }
 
 .share-strip span {
-    color: var(--he-neutral);
+    color: var(--he-neutral-ink);
     font-size: 0.76rem;
     font-weight: 800;
     letter-spacing: 0.08em;
