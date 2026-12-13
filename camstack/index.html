@@ -241,8 +241,10 @@
             min-height: 44px;
             padding: 0 22px;
             border-radius: var(--cb-radius-control);
+            font-family: inherit;
             font-size: 14px;
             font-weight: 700;
+            cursor: pointer;
         }
         .btn--primary {
             background: var(--cb-accent-solid);
@@ -681,10 +683,9 @@
         }
         .v4v-card p {
             margin: 0;
-            font-size: 14.5px;
-            line-height: 1.65;
+            font-size: 15px;
+            line-height: 1.6;
             color: var(--cb-text-secondary);
-            text-wrap: pretty;
         }
         .v4v-card .v4v-action {
             margin-top: auto;
@@ -983,7 +984,7 @@
     <header id="site-header">
         <div class="container header-inner">
             <a class="header-brand" href="/" aria-label="HarpElle home">
-                <img class="header-logo" src="/assets/brand/HarpElle_Primary_Light.svg" alt="HarpElle" height="40">
+                <img class="header-logo" src="/assets/brand/HarpElle_Primary_Transparent.svg" alt="HarpElle" height="40">
             </a>
             <nav class="site-nav" aria-label="Primary">
                 <a class="nav-secondary" href="/">Studio</a>
@@ -1133,13 +1134,13 @@
             <div class="section-head">
                 <div class="overline">Value for Value</div>
                 <h2>An invitation, not a price.</h2>
-                <p>Everything CamStack can do, it does for every church from day one. Nothing is locked behind a paid tier, and you will never see a subscription prompt during a service. If CamStack serves your team well, you decide what it was worth and return value through time, talent, or treasure.</p>
+                <p>Everything CamStack can do works for every church from day one. Nothing is held back behind a paid tier, and you will never see a subscription prompt during a service. If it serves your team well, return value through time, talent, or treasure.</p>
             </div>
             <div class="v4v-grid">
                 <article class="v4v-card v4v-card--accent">
                     <div class="overline">Treasure</div>
                     <h3>Send any amount by card</h3>
-                    <p>One-time voluntary support processed through Stripe under HarpElle LLC. Pick any amount you choose, with no subscription and nothing to cancel later. It helps cover developer accounts, testing gear, and ongoing updates.</p>
+                    <p>One-time support through Stripe under HarpElle LLC. Pick any amount, with no subscription or anything to cancel. It covers developer accounts, test gear, and updates.</p>
                     <div class="v4v-action">
                         <a class="btn btn--primary" href="https://buy.stripe.com/00wbJ13OT0Kj7GU31ZaVa0b" rel="noopener">Send any amount by card</a>
                     </div>
@@ -1147,18 +1148,21 @@
                 <article class="v4v-card">
                     <div class="overline overline--muted">Time</div>
                     <h3>Tell another church</h3>
-                    <p>There is no marketing budget behind CamStack. Recommending it to another church tech director, volunteer lead, or livestream team is worth more than any ad we could buy, and it costs a single sentence.</p>
+                    <p>There is no marketing budget here. Passing CamStack along to another church tech director or livestream team is worth more than any ad we could buy, and it takes one sentence.</p>
+                    <div class="v4v-action">
+                        <button type="button" class="btn btn--outline" data-copy-link="https://harpelle.com/camstack/">Copy CamStack link</button>
+                    </div>
                 </article>
                 <article class="v4v-card">
                     <div class="overline overline--muted">Talent</div>
                     <h3>Tell us what is wrong</h3>
-                    <p>Testing a camera model we have not seen yet, reporting a firmware quirk, or telling us when a control felt confusing at 10:58 on Sunday morning is a genuine contribution that helps every church using CamStack.</p>
+                    <p>Reporting a camera model, a firmware quirk, or a moment that felt confusing on Sunday morning is a real contribution that helps every church team.</p>
                     <div class="v4v-action">
                         <a class="btn btn--outline" href="mailto:info@harpelle.com?subject=CamStack%20Feedback">Write to info@harpelle.com</a>
                     </div>
                 </article>
             </div>
-            <p class="v4v-note">We ask once, plainly, and then get out of the way. If your church uses CamStack every Sunday and never pays a dollar, it is still yours with every feature unlocked.</p>
+            <p class="v4v-note">We ask once, plainly, and get out of the way. If your church uses CamStack every Sunday and never pays a dollar, every feature stays yours.</p>
         </section>
 
         <section id="setup" class="container section-block section-block--tight-bottom">
@@ -1282,7 +1286,7 @@
         <div class="container footer-inner">
             <div class="footer-top">
                 <a class="footer-brand" href="/" aria-label="HarpElle home">
-                    <img src="/assets/brand/HarpElle_Primary_Light.svg" alt="HarpElle" height="34">
+                    <img src="/assets/brand/HarpElle_Primary_Transparent.svg" alt="HarpElle" height="34">
                 </a>
                 <nav class="footer-links" aria-label="Footer">
                     <a href="/">HarpElle Studio</a>
@@ -1307,6 +1311,19 @@
         };
         window.addEventListener('scroll', onScroll, { passive: true });
         onScroll();
+
+        var copyBtn = document.querySelector('[data-copy-link]');
+        if (copyBtn) {
+            copyBtn.addEventListener('click', function () {
+                var url = copyBtn.getAttribute('data-copy-link');
+                if (navigator.clipboard && navigator.clipboard.writeText) {
+                    navigator.clipboard.writeText(url).then(function () {
+                        copyBtn.textContent = 'Link copied';
+                        setTimeout(function () { copyBtn.textContent = 'Copy CamStack link'; }, 2200);
+                    });
+                }
+            });
+        }
     })();
     </script>
 </body>
