@@ -21,6 +21,7 @@ Plainspoken precision: warm, calm, specific, and human. American English. Senten
 | `/camstack/` | Evaluate CamStack 1.2 for church PTZOptics control, download, and set up | Downloads DMG/ZIP, follows setup guide, or connects with other HarpElle work |
 | `/volleytally/` | Learn about VolleyTally | Reaches App Store, Google Play, or the policy at volleytallyapp.com |
 | `/volleytally/privacy.html`, `/privacypolicy.html` | Old VolleyTally policy addresses | Reaches the current policy at volleytallyapp.com |
+| `/volleytrack/privacy.html` | Old VolleyTrack policy address | Reaches the current policy at volleytrackapp.com |
 | `/volleytrack/*` | Legacy product, help, demo, feedback, and legal pages | Reaches help documentation or legal pages without broken links |
 | `/404.html` | Recover from a broken or mistyped URL | Returns to `/` or `/camstack/` |
 
