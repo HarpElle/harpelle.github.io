@@ -94,15 +94,18 @@
                 </div>
                 <div class="field full">
                     <label for="matchContext">Match context <span class="badge free">Optional</span></label>
-                    <textarea id="matchContext" name="matchContext" placeholder="Example: summer league match, best-of-3, scoring solo, one spectator joined Fan mode"></textarea>
+                    <textarea id="matchContext" name="matchContext" data-limit="500" data-limit-name="Match context" aria-describedby="matchContext-limit" placeholder="Example: summer league match, best-of-3, scoring solo, one spectator joined Fan mode"></textarea>
+                    <small id="matchContext-limit" class="field-limit">Up to 500 characters.</small>
                 </div>
                 <div class="field full">
                     <label for="blockers">What blocked you, if anything?</label>
-                    <textarea id="blockers" name="blockers" placeholder="Anything that would stop you from using VolleyTrack during the season."></textarea>
+                    <textarea id="blockers" name="blockers" data-limit="800" data-limit-name="What blocked you" aria-describedby="blockers-limit" placeholder="Anything that would stop you from using VolleyTrack during the season."></textarea>
+                    <small id="blockers-limit" class="field-limit">Up to 800 characters.</small>
                 </div>
                 <div class="field full">
                     <label for="notes">Your feedback</label>
-                    <textarea id="notes" name="notes" required placeholder="What happened, what you expected, and anything that would help track it down."></textarea>
+                    <textarea id="notes" name="notes" data-limit="2000" data-limit-name="Your feedback" aria-describedby="notes-limit" required placeholder="What happened, what you expected, and anything that would help track it down."></textarea>
+                    <small id="notes-limit" class="field-limit">Up to 2,000 characters.</small>
                 </div>
                 <div class="hidden-field" aria-hidden="true">
                     <label for="website">Website</label>
@@ -139,16 +142,59 @@
         document.getElementById('startedAt').value = String(Date.now());
         document.getElementById('sourceUrl').value = window.location.href;
 
+        // These match the Worker, which cuts longer text without saying so.
+        // No maxlength here: it would silently cut a pasted report.
+        const limitedFields = [...form.querySelectorAll('[data-limit]')];
+        let showingLimitError = false;
+
+        function describeOverage(field) {
+            const limit = Number(field.dataset.limit);
+            const over = field.value.length - limit;
+            if (over <= 0) return '';
+            return `${over.toLocaleString('en-US')} ${over === 1 ? 'character' : 'characters'} over the limit of ${limit.toLocaleString('en-US')}`;
+        }
+
+        function updateLimit(field) {
+            const overage = describeOverage(field);
+            const hint = document.getElementById(`${field.id}-limit`);
+            hint.textContent = overage ? `${overage}.` : `Up to ${Number(field.dataset.limit).toLocaleString('en-US')} characters.`;
+            hint.classList.toggle('over', Boolean(overage));
+            if (overage) field.setAttribute('aria-invalid', 'true');
+            else field.removeAttribute('aria-invalid');
+        }
+
+        limitedFields.forEach((field) => field.addEventListener('input', () => {
+            updateLimit(field);
+            if (showingLimitError) {
+                showingLimitError = false;
+                statusBox.className = 'form-status';
+                statusBox.textContent = '';
+            }
+        }));
+
         form.addEventListener('submit', async (event) => {
             event.preventDefault();
             statusBox.className = 'form-status';
             statusBox.textContent = '';
+            showingLimitError = false;
+
+            limitedFields.forEach(updateLimit);
+            const tooLong = limitedFields.filter(describeOverage);
+            if (tooLong.length) {
+                const details = tooLong.map((field) => `"${field.dataset.limitName}" is ${describeOverage(field)}.`).join(' ');
+                statusBox.textContent = `Not sent yet. ${details} Your text is still here. Shorten it and send again, or email info@volleytrackapp.com.`;
+                statusBox.className = 'form-status error show';
+                showingLimitError = true;
+                tooLong[0].focus();
+                return;
+            }
 
             const button = form.querySelector('button[type="submit"]');
             button.disabled = true;
             button.textContent = 'Sending...';
 
             const data = Object.fromEntries(new FormData(form).entries());
+            let rejection = '';
 
             try {
                 const response = await fetch(form.dataset.endpoint, {
@@ -157,6 +203,7 @@
                     body: JSON.stringify(data),
                 });
                 const result = await response.json().catch(() => ({}));
+                if (response.status === 400 && typeof result.error === 'string') rejection = result.error;
                 if (!response.ok || result.error) throw new Error(result.error || 'Request failed');
                 statusBox.textContent = 'Got it. Thanks for helping make VolleyTrack better. We read every note.';
                 statusBox.className = 'form-status success show';
@@ -164,7 +211,7 @@
                 document.getElementById('startedAt').value = String(Date.now());
                 document.getElementById('sourceUrl').value = window.location.href;
             } catch (error) {
-                statusBox.textContent = 'That did not go through. Try again in a moment, or email info@volleytrackapp.com.';
+                statusBox.textContent = rejection || 'That did not go through. Try again in a moment, or email info@volleytrackapp.com.';
                 statusBox.className = 'form-status error show';
             } finally {
                 button.disabled = false;

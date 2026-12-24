@@ -401,6 +401,15 @@ h1 {
     font-size: 0.78rem;
 }
 
+.field .field-limit {
+    color: var(--he-neutral-ink);
+}
+
+.field .field-limit.over {
+    color: #7C2E28;
+    font-weight: 800;
+}
+
 .field input,
 .field select,
 .field textarea {
