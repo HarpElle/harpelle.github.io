@@ -428,6 +428,11 @@ h1 {
     resize: vertical;
 }
 
+/* Keeps a too-long field clear of the sticky header, up to 197px tall on phones. */
+.field textarea[data-limit] {
+    scroll-margin-top: 210px;
+}
+
 .field input:focus,
 .field select:focus,
 .field textarea:focus {

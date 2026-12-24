@@ -172,6 +172,9 @@
             }
         }));
 
+        // The browser can put text back in the fields after Back.
+        window.addEventListener('pageshow', () => limitedFields.forEach(updateLimit));
+
         form.addEventListener('submit', async (event) => {
             event.preventDefault();
             statusBox.className = 'form-status';
@@ -185,7 +188,9 @@
                 statusBox.textContent = `Not sent yet. ${details} Your text is still here. Shorten it and send again, or email info@volleytrackapp.com.`;
                 statusBox.className = 'form-status error show';
                 showingLimitError = true;
-                tooLong[0].focus();
+                // focus() alone can leave the field behind the sticky header.
+                tooLong[0].focus({ preventScroll: true });
+                tooLong[0].scrollIntoView({ block: 'center' });
                 return;
             }
 
@@ -208,6 +213,7 @@
                 statusBox.textContent = 'Got it. Thanks for helping make VolleyTrack better. We read every note.';
                 statusBox.className = 'form-status success show';
                 form.reset();
+                limitedFields.forEach(updateLimit);
                 document.getElementById('startedAt').value = String(Date.now());
                 document.getElementById('sourceUrl').value = window.location.href;
             } catch (error) {
