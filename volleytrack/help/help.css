@@ -401,6 +401,15 @@ h1 {
     font-size: 0.78rem;
 }
 
+.field .field-limit {
+    color: var(--he-neutral-ink);
+}
+
+.field .field-limit.over {
+    color: #7C2E28;
+    font-weight: 800;
+}
+
 .field input,
 .field select,
 .field textarea {
@@ -417,6 +426,11 @@ h1 {
 .field textarea {
     min-height: 132px;
     resize: vertical;
+}
+
+/* Keeps a too-long field clear of the sticky header, up to 197px tall on phones. */
+.field textarea[data-limit] {
+    scroll-margin-top: 210px;
 }
 
 .field input:focus,

@@ -17,36 +17,39 @@
             <p class="eyebrow">Before Play</p>
             <h1>Match and Lineup Setup</h1>
             <p>A clean lineup setup prevents most scoring and substitution problems later. Take one extra minute before the first serve.</p>
-            <div class="quick-panel"><strong>Quick answer:</strong> Choose match format, enter opponent, set the six rotation slots from the lineup the referee checks, then confirm the first server when play is about to begin. If a libero enters after the lineup check, use the substitute/libero flow from the live screen.</div>
+            <div class="quick-panel"><strong>Quick answer:</strong> Choose match format, enter opponent, put your first server in P1 and fill the other slots in serving order, then choose which team serves first when play is about to begin. If you fill an empty court on the live screen instead, put players where they stand. If a libero enters after the lineup check, use the substitute/libero flow from the live screen.</div>
             <figure class="article-visual full">
                 <img src="/assets/volleytrack/screens/set-lineup.jpg" alt="VolleyTrack match setup screen showing season, event, opponent, date, match format, and starting lineup controls" loading="lazy">
-                <figcaption>Match setup keeps format, opponent, event, and lineup context together before the first serve.</figcaption>
+                <figcaption>Match setup keeps format, opponent, event, and lineup context together before the first serve. This picture is from an earlier version, so its format buttons differ from the ones described below.</figcaption>
             </figure>
             <h2>Choose match details</h2>
             <p>For season matches, choose the season, optional event, opponent, date, and time. You can schedule the match for later or start it when you are ready to score.</p>
             <h2>Choose the match format</h2>
-            <p>Use the preset that matches the event rules. If the event has a cap or nonstandard third set, use Custom so set endings are handled correctly.</p>
+            <p>Use the format that matches the event rules. If the event has a cap or a nonstandard third set, change the rules too so each set ends at the right score.</p>
             <ul>
-                <li>Best-of-3 or best-of-5 for regular match play.</li>
-                <li>2-set seeding for pool-play formats where both sets are played.</li>
-                <li>Custom for caps, different target scores, or special tournament rules.</li>
-                <li>Advanced rules let you set timeouts, substitutions, target score, win-by, and score cap.</li>
+                <li>Best of 3 or Best of 5 for regular match play.</li>
+                <li>Play 2 or Play 3 for pool play, where every set is played and counts.</li>
+                <li>To change the target score, win-by, score cap, timeouts, or substitutions, open Customize Rules &amp; Scoring in match setup, or Rules in Quick Match.</li>
             </ul>
             <h2>Enter the starting rotation</h2>
-            <p>Formal lineup setup is tied to a saved season roster. Quick Match lineup mode starts with empty live court slots so you can assign players as you go.</p>
+            <p>Formal lineup setup is tied to a saved season roster. In Quick Match, a saved team can also set its lineup on the setup screen. Without one, the live court starts empty and you fill it there. The right order depends on which screen you use. <strong>On the setup screen, use serving order:</strong></p>
             <ol class="step-list">
-                <li>Put the starting server in P1 if your team serves first.</li>
-                <li>Continue around the rotation in order through P6.</li>
-                <li>If the opponent serves first, still enter your on-court rotation accurately; confirm the server prompt when asked.</li>
+                <li>Put your first server in P1, even if the opponent serves first.</li>
+                <li>Fill P2 through P6 in serving order.</li>
+                <li>Choose which team serves first. If it is the opponent, VolleyTrack moves everyone back one spot. Your first server starts in P2 and reaches P1 at your first side-out.</li>
             </ol>
+            <ul>
+                <li><strong>On the live screen, put each player where they stand for the first serve.</strong> Use their rotation spots, not your serve-receive formation. The one-spot move does not apply to players you add here, so if the opponent serves first, your first server goes in P2. Do the same if you tap Change lineup at the start of a later set.</li>
+                <li><strong>Before the first serve, compare the screen with the floor.</strong> If everyone is one spot off, tap a Rotate arrow once. The right arrow moves the player in P2 to P1. The left arrow moves the player in P1 to P2. Compare again if you use Edit setup before play starts, because it can put the setup screen lineup back on the court without the one-spot move.</li>
+            </ul>
             <h2>Handle liberos after lineup check</h2>
-            <p>For most matches, enter the actual starting lineup that is checked before the set. Once the lineup is accepted and a libero enters for a back-row player, long-press that back-row live court slot from the live screen and use Mark as Libero or the libero replacement flow.</p>
+            <p>For most matches, enter the actual starting lineup that is checked before the set. When a libero comes in on the live screen, long-press the back-row player who is leaving, choose the libero from the list, and answer Yes if VolleyTrack asks Libero Replacement?</p>
             <ul>
                 <li>Only one libero should be on court at a time.</li>
                 <li>Liberos are shown with an alternate color so they stand out from regular players.</li>
                 <li>Libero entries and corrections do not count against the substitution counter.</li>
                 <li>Valid libero correction spots are the back-row positions P1, P5, and P6.</li>
-                <li>If a player was accidentally entered as a normal starter, mark them as libero from a valid back-row context instead of using a counted substitution.</li>
+                <li>If the libero is already on court but was entered as a normal starter, long-press the libero and turn on Make (name) the libero. That switch marks the player on court, so do not use it for a libero on the bench.</li>
             </ul>
             <div class="callout warning"><strong>Lineup changes before 0-0 are corrections.</strong> If a player changes before play begins, the app should not create a substitution pair or decrement sub counts.</div>
             <h2>Confirm first server</h2>

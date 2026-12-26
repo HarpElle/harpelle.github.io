@@ -20,7 +20,7 @@
             <div class="quick-panel"><strong>Quick answer:</strong> Tap the score only when you just need the point. For stats, select the player or players first, choose the action, then choose the result or rating. Undo the last mistake immediately, and use score correction for older errors.</div>
             <figure class="article-visual full">
                 <img src="/assets/volleytrack/screens/live-scoring.jpg" alt="VolleyTrack live scoring screen with Dread Pirates VC leading Florin Falcons 18 to 14" loading="lazy">
-                <figcaption>The live screen keeps score, server, rotation, and common stat actions visible while the match is moving.</figcaption>
+                <figcaption>The live screen keeps score, server, rotation, and common stat actions visible while the match is moving. This picture is from an earlier version, so its stat buttons differ from the ones described below.</figcaption>
             </figure>
             <h2>Score-only rallies</h2>
             <ol class="step-list">
@@ -28,18 +28,19 @@
                 <li>Let VolleyTrack update the score and serving team. When your team wins serve back, the tracked lineup rotates automatically.</li>
                 <li>Use this path when preserving the scoreboard matters more than recording the full stat sequence.</li>
             </ol>
-            <p>If you start a Quick Match in Just Score mode with no roster, VolleyTrack hides the lineup cards, stat grid, substitutions, and voice input. That mode is intentionally focused on score, serve, and timeouts.</p>
+            <p>If you choose Just score in Quick Match, VolleyTrack hides the stat buttons so you can focus on score, serve, and timeouts.</p>
             <h2>Stat-tracked rallies</h2>
             <p>Do not tap the score first when you want player stats. Start with the player cards, then choose the action and rating so VolleyTrack can update the score from the result.</p>
             <ul>
-                <li><strong>Serve:</strong> When your team serves, the P1 server is selected for you. Tap Serve, then choose Ace, Good, or Error.</li>
-                <li><strong>Receive:</strong> When the opponent serves, select the passer first. Tap Receive, then choose 3 Perfect, 2 Good, 1 Poor, Error No Point, or Error Point.</li>
-                <li><strong>Attack:</strong> Select the setter first and the attacker second. Tap Attack, then choose Kill, Good, or Error.</li>
-                <li><strong>Block:</strong> Select the blocker, then tap Block. A block immediately awards your team a point.</li>
+                <li><strong>Serve:</strong> When your team serves, the P1 server is selected for you. Tap Ace, Good serve, or Serve error.</li>
+                <li><strong>Receive:</strong> When the opponent serves, select the passer first. Tap Serve receive, then choose 3, 2, or 1. For a mistake, tap Receive error, then choose No point if play continues or Point if the rally is over.</li>
+                <li><strong>Attack:</strong> Select the setter first and the attacker second. Tap Attack, then choose Kill, Good, Error, or Blocked.</li>
+                <li><strong>Pass:</strong> For any pass after the serve receive, select the passer and tap Pass, then choose 3, 2, 1, or Pass error.</li>
                 <li><strong>Dig:</strong> Select the defender, then tap Dig. A dig keeps the rally moving and does not change the score.</li>
-                <li><strong>Error:</strong> During a rally, tap Error and choose Drop, Passing Error, or Setting Error. These award the point to the opponent.</li>
+                <li><strong>End:</strong> For a block or an error that ends the rally, select the player and tap End, then choose Block, Drop, Passing error, or Setting error. With no player selected, End also has Opponent error and Opponent kill, ace or block.</li>
+                <li><strong>Double block:</strong> Select both blockers, then tap Block. The second player you select gets the block, and the first gets the assist.</li>
             </ul>
-            <div class="callout"><strong>What changes the score:</strong> Aces, kills, and blocks add a point for your team. Serve errors, attack errors, Error Point receives, drops, passing errors, and setting errors add a point for the opponent. Good serves, receive ratings, Error No Point receives, good attacks, and digs keep the rally moving without changing the score.</div>
+            <div class="callout"><strong>What changes the score:</strong> Aces, kills, blocks, and opponent errors add a point for your team. Serve errors, attack errors, blocked attacks, a Receive error marked Point, drops, passing errors, setting errors, and an opponent kill, ace, or block add a point for the opponent. Good serves, receive and pass ratings, a Receive error marked No point, good attacks, and digs do not change the score.</div>
             <h2>Side-outs and rotation</h2>
             <p>If the rally creates a side-out, VolleyTrack changes the serving team and advances your rotation when your team wins serve back. If a libero would rotate to the front row, the app can automatically swap the libero out according to the saved pairing.</p>
             <h2>Timeouts</h2>
@@ -52,7 +53,9 @@
             <h2>Correct the score</h2>
             <p>Long-press the score to correct the number when the scoreboard and real match diverge. Score correction does not recalculate serving team, rally state, rotation, or history, so use it for the score only.</p>
             <h2>End sets deliberately</h2>
-            <p>When a set reaches the target, choose the correct modal action: Keep Playing to close the modal only, Correct Score to return to the live screen and edit the score, Start Next Set to advance, or Finish Match to end the match.</p>
+            <p>When a set is won, a sheet opens. Tap the main button to go on: Start Set 2, for example, or Finish Match when the match is over.</p>
+            <p>If the score is wrong, tap Back to Set 1 (or the set you just played), then Edit score under the scoreboard. Edit score opens the winning team's score. To fix the other team's score, long-press it.</p>
+            <p>If the new score still ends the set, the sheet opens again. You can also tap End Set under the scoreboard. If the set is not over, keep playing. The sheet opens when a team wins the set. Do not use End Set in the match menu here, because it ends the set at the score shown.</p>
             <h2>Related guides</h2>
             <div class="related-grid"><a class="related-card" href="/volleytrack/help/voice-input/">Voice input</a><a class="related-card" href="/volleytrack/help/stats-summaries-ai/">Review stats and summaries</a></div>
         </article>
